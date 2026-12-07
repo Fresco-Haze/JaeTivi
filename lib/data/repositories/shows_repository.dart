@@ -220,28 +220,53 @@ class ShowsRepository {
     }
   }
 
-  /// Find streams for a show/movie. Returns both cached (instant) and
-  /// non-cached torrent sources so the user can pick.
+ /// Free, debrid-less web sources. These are embed pages, not media files,
+  /// so they open in a browser rather than the media_kit player.
+  List<ResolvedStream> _webSources(String imdbId, {int? season, int? episode}) {
+    final isEp = season != null && episode != null;
+    final path = isEp ? 'tv/$imdbId/$season/$episode' : 'movie/$imdbId';
+    ResolvedStream mk(String label, String url) => ResolvedStream(
+          url: url,
+          filename: '$label — opens in browser',
+          source: 'web',
+          isCached: true,
+        );
+    return [
+      mk('vidsrc.to', 'https://vidsrc.to/embed/$path'),
+      mk('vidsrc.me', isEp
+          ? 'https://vidsrc.me/embed/tv?imdb=$imdbId&season=$season&episode=$episode'
+          : 'https://vidsrc.me/embed/movie?imdb=$imdbId'),
+      mk('vidsrc.xyz', isEp
+          ? 'https://vidsrc.xyz/embed/tv?imdb=$imdbId&season=$season&episode=$episode'
+          : 'https://vidsrc.xyz/embed/movie?imdb=$imdbId'),
+      mk('2embed', 'https://2embed.cc/embed/$imdbId'),
+      mk('embed.su', 'https://embed.su/embed/$path'),
+    ];
+  }
+
   Future<List<ResolvedStream>> resolveStreams({
     required String imdbId,
     int? season,
     int? episode,
   }) async {
+    // Free web sources, only when no debrid service is configured
+    final webSources = _debrid == null
+        ? _webSources(imdbId, season: season, episode: episode)
+        : <ResolvedStream>[];
+
     // Step 1: Search for torrent hashes via Torrentio
-    List<TorrentResult> torrents;
-    if (season != null && episode != null) {
-      torrents = await _torrentSearch.searchEpisode(
-        imdbId,
-        season: season,
-        episode: episode,
-      );
-    } else {
-      torrents = await _torrentSearch.searchMovie(imdbId);
+    List<TorrentResult> torrents = [];
+    try {
+      torrents = (season != null && episode != null)
+          ? await _torrentSearch.searchEpisode(imdbId, season: season, episode: episode)
+          : await _torrentSearch.searchMovie(imdbId);
+    } catch (e) {
+      _log.w('Torrent search failed for $imdbId: $e');
     }
 
     if (torrents.isEmpty) {
       _log.w('No torrents found for $imdbId');
-      return [];
+      return webSources;
     }
 
     // Sort by quality (best first)
@@ -283,7 +308,7 @@ class ShowsRepository {
       return 0;
     });
 
-    return results;
+    return [...webSources, ...results];
   }
 
   /// Resolve a specific torrent via Real-Debrid (add magnet → wait → stream URL)
@@ -297,7 +322,6 @@ class ShowsRepository {
     return await _debrid.resolveFromMagnet(magnetUrl, onProgress: onProgress);
   }
 
-  /// Enrich a list of shows with TMDB poster/backdrop URLs
   Future<List<Show>> _enrichWithTmdb(List<Show> shows) async {
     if (_tmdb == null) return shows;
 

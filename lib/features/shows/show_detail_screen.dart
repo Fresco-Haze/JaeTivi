@@ -8,6 +8,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../data/models/show.dart';
 import 'shows_providers.dart';
+import 'dart:io';
+
+import 'webview_screen.dart';
 
 /// Detail screen for a show or movie — backdrop, info, seasons, episodes, play
 class ShowDetailScreen extends ConsumerStatefulWidget {
@@ -559,8 +562,27 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
   }
 
   Future<void> _resolveAndPlay(ResolvedStream stream, String title) async {
+   // Web source — open in the in-app WebView
     if (stream.magnetUrl == null) {
-      _showSnackbar('No magnet URL available');
+      if (stream.url.isEmpty) {
+        _showSnackbar('No URL for this source');
+        return;
+      }
+      if (Platform.isLinux) {
+        final uri = Uri.parse(stream.url);
+        if (await canLaunchUrl(uri)) {
+          await launchUrl(uri, mode: LaunchMode.externalApplication);
+        } else {
+          _showSnackbar('Could not open source');
+        }
+        return;
+      }
+      if (!mounted) return;
+      Navigator.of(context).push(
+        MaterialPageRoute(
+          builder: (_) => WebViewScreen(url: stream.url, title: title),
+        ),
+      );
       return;
     }
     _showSnackbar(stream.isCached ? 'Preparing stream…' : 'Preparing stream — this may take a moment…');

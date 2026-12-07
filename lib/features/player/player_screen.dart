@@ -19,6 +19,7 @@ import '../casting/cast_dialog.dart';
 import '../channels/channel_debug_dialog.dart';
 import 'player_control_bar.dart';
 import 'player_service.dart';
+import 'source_picker.dart';
 import 'stream_info_badges.dart';
 
 /// Full-screen video player with overlay controls and keyboard navigation.
@@ -80,6 +81,9 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
   List<SubtitleTrack> _subtitleTracks = [];
   List<AudioTrack> _audioTracks = [];
 
+  // Stream sources (provider alternatives for the playing channel)
+  StreamSubscription<String?>? _urlSub;
+
   @override
   void initState() {
     super.initState();
@@ -93,6 +97,14 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
     }
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
     _startPlayback();
+    // Rebuild when the stream changes (auto-failover or manual source switch)
+    _urlSub = ref.read(playerServiceProvider).currentUrlStream.listen((_) {
+      if (!mounted) return;
+      final label = _currentSourceLabel(_buildSources());
+      setState(() {
+        if (label.isNotEmpty) _providerName = label;
+      });
+    });
     _autoHideOverlay();
     _loadEpgInfo();
     _loadFavoriteState();
@@ -212,6 +224,102 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
     return _currentUrlIndex < urls.length - 1;
   }
 
+  /// Sources for the channel that is playing: the channel's own stream plus
+  /// every matched alternative from other providers.
+  List<PlayerSource> _buildSources() {
+    if (widget.channels.isEmpty) {
+      final urls = [widget.streamUrl, ...widget.alternativeUrls]
+          .where((u) => u.isNotEmpty)
+          .toSet()
+          .toList();
+      return [
+        for (var i = 0; i < urls.length; i++)
+          PlayerSource(url: urls[i], label: 'Source ${i + 1}'),
+      ];
+    }
+
+    final alternatives = ref.read(streamAlternativesProvider);
+    final ch = widget.channels[_channelIndex];
+    final ownUrl = ch['streamUrl']?.toString() ?? '';
+    final sources = <PlayerSource>[];
+    if (ownUrl.isNotEmpty) {
+      final name = alternatives.providerName(ch['providerId']?.toString() ?? '');
+      sources.add(PlayerSource(
+        url: ownUrl,
+        label: name.isEmpty ? 'Source 1' : name,
+        detail: 'This channel',
+      ));
+    }
+    final details = alternatives.getAlternativeDetails(
+      channelId: ch['id']?.toString() ?? '',
+      epgChannelId: ch['epgId']?.toString(),
+      tvgId: ch['tvgId']?.toString(),
+      channelName: ch['name']?.toString(),
+      vanityName: ch['vanityName']?.toString(),
+      originalName: ch['tvgName']?.toString(),
+      excludeUrl: ownUrl,
+    );
+    for (final d in details) {
+      final url = d.channel.streamUrl;
+      if (url.isEmpty || sources.any((x) => x.url == url)) continue;
+      sources.add(PlayerSource(
+        url: url,
+        label: d.providerName.isEmpty ? 'Source ${sources.length + 1}' : d.providerName,
+        detail: d.matchReason,
+        health: d.healthScore,
+      ));
+    }
+
+    // Also include the candidates auto-failover would try. They come from a
+    // looser name match than the detailed matcher above, so they cover cases
+    // like "NHRA TV" vs "NHRA TV (1080p)".
+    final looseUrls = alternatives.getAlternatives(
+      channelId: ch['id']?.toString() ?? '',
+      epgChannelId: ch['epgId']?.toString(),
+      tvgId: ch['tvgId']?.toString(),
+      channelName: ch['name']?.toString(),
+      vanityName: ch['vanityName']?.toString(),
+      originalName: ch['tvgName']?.toString(),
+      excludeUrl: ownUrl,
+    );
+    for (final url in looseUrls) {
+      if (url.isEmpty || sources.any((x) => x.url == url)) continue;
+      final other = alternatives.channelForUrl(url);
+      final provider =
+          other == null ? '' : alternatives.providerName(other.providerId);
+      sources.add(PlayerSource(
+        url: url,
+        label: provider.isEmpty ? 'Source ${sources.length + 1}' : provider,
+        detail: other == null ? 'similar name' : 'similar name · ${other.name}',
+      ));
+    }
+    return sources;
+  }
+
+  String _currentSourceLabel(List<PlayerSource> sources) {
+    final url = ref.read(playerServiceProvider).currentUrl;
+    for (final s in sources) {
+      if (s.url == url) return s.label;
+    }
+    return '';
+  }
+
+  Future<void> _showSourcePicker() async {
+    final ps = ref.read(playerServiceProvider);
+    final picked = await showSourcePicker(
+      context,
+      sources: _buildSources(),
+      currentUrl: ps.currentUrl,
+      failedUrls: ps.failedUrls,
+    );
+    if (picked == null || !mounted) return;
+    await ps.switchToUrl(picked.url);
+    if (mounted) {
+      setState(() => _providerName = picked.label);
+      _autoHideOverlay();
+    }
+  }
+
   void _switchToNextStream() {
     setState(() => _currentUrlIndex++);
     final urls = [widget.streamUrl, ...widget.alternativeUrls];
@@ -227,7 +335,7 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
       final urls = [widget.streamUrl, ...widget.alternativeUrls];
       final success = await castService.castTo(
         device,
-        urls[_currentUrlIndex],
+        ref.read(playerServiceProvider).currentUrl ?? urls[_currentUrlIndex],
         title: widget.channelName,
       );
       if (success && mounted) {
@@ -493,6 +601,7 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
 
   @override
   void dispose() {
+    _urlSub?.cancel();
     _overlayTimer?.cancel();
     _volumeTimer?.cancel();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
@@ -502,6 +611,7 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
   @override
   Widget build(BuildContext context) {
     final playerService = ref.watch(playerServiceProvider);
+    final sources = _buildSources();
 
     return Focus(
       autofocus: true,
@@ -531,6 +641,9 @@ class _PlayerScreenState extends ConsumerState<PlayerScreen> {
                 onSubtitleSelect: _showSubtitlePicker,
                 audioTrackCount: _audioTracks.length,
                 onAudioSelect: _showAudioPicker,
+                onSourceSelect: _showSourcePicker,
+                sourceCount: sources.length,
+                sourceLabel: _currentSourceLabel(sources),
                 onCastTap: () => _showCastPicker(),
                 onBackTap: () {
                   GoRouter.of(context).canPop()

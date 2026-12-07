@@ -66,6 +66,14 @@ class StreamAlternativesService {
     return null;
   }
 
+  /// Find the channel that owns the given stream URL, or null.
+  Channel? channelForUrl(String url) {
+    for (final ch in _allChannels) {
+      if (ch.streamUrl == url) return ch;
+    }
+    return null;
+  }
+
   /// Rebuild the index. Call on init, after EPG refresh, or provider changes.
   Future<void> rebuild() async {
     _vanityIndex.clear();

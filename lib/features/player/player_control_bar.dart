@@ -23,6 +23,9 @@ class PlayerControlBar extends ConsumerStatefulWidget {
   final VoidCallback? onSubtitleToggle;
   final VoidCallback? onSubtitleSelect;
   final VoidCallback? onAudioSelect;
+  final VoidCallback? onSourceSelect;
+  final String sourceLabel;
+  final int sourceCount;
   final bool isCasting;
   final bool isFavorite;
   final bool hasSubtitles;
@@ -43,6 +46,9 @@ class PlayerControlBar extends ConsumerStatefulWidget {
     this.onSubtitleToggle,
     this.onSubtitleSelect,
     this.onAudioSelect,
+    this.onSourceSelect,
+    this.sourceLabel = '',
+    this.sourceCount = 0,
     this.isCasting = false,
     this.isFavorite = false,
     this.hasSubtitles = false,
@@ -381,6 +387,40 @@ class _PlayerControlBarState extends ConsumerState<PlayerControlBar> {
                                   ),
                                 ),
                               ],
+                            ),
+                          ),
+                        ),
+                      // Stream source selector (only if the channel has alternatives)
+                      if (widget.sourceCount > 0)
+                        Tooltip(
+                          message: 'Switch source',
+                          child: InkWell(
+                            borderRadius: BorderRadius.circular(16),
+                            onTap: widget.onSourceSelect,
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
+                              child: Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  const Icon(Icons.swap_horiz, color: Colors.white, size: 20),
+                                  const SizedBox(width: 4),
+                                  ConstrainedBox(
+                                    constraints: const BoxConstraints(maxWidth: 110),
+                                    child: Text(
+                                      widget.sourceLabel.isEmpty
+                                          ? 'Source'
+                                          : widget.sourceLabel,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: const TextStyle(
+                                          color: Colors.white,
+                                          fontSize: 11,
+                                          fontWeight: FontWeight.w600),
+                                    ),
+                                  ),
+                                  const Icon(Icons.arrow_drop_down, color: Colors.white70, size: 18),
+                                ],
+                              ),
                             ),
                           ),
                         ),

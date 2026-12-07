@@ -3208,7 +3208,7 @@ class _ChannelsScreenState extends ConsumerState<ChannelsScreen> {
                       return ClipRect(
                         child: OverflowBox(
                           alignment: Alignment.centerLeft,
-                          maxWidth: totalWidth,
+                          minWidth: 0, maxWidth: totalWidth,
                           child: Transform.translate(
                             offset: Offset(-hOffset, 0),
                             child: _buildGuideRowProgrammes(epgMember!, database, dayStart, dayEnd, totalMinutes: totalMinutes, totalWidth: totalWidth),
@@ -4950,7 +4950,7 @@ class _ChannelsScreenState extends ConsumerState<ChannelsScreen> {
                                       return ClipRect(
                                         child: OverflowBox(
                                           alignment: Alignment.centerLeft,
-                                          maxWidth: totalWidth,
+                                          minWidth: 0, maxWidth: totalWidth,
                                           child: Transform.translate(
                                             offset: Offset(-hOffset, 0),
                                             child: _buildGuideRowProgrammes(channel, database, dayStart, dayEnd, totalMinutes: totalMinutes, totalWidth: totalWidth),

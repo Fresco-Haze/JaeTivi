@@ -40,6 +40,14 @@ class PlayerService {
   String? _currentChannelName;
   String? _currentVanityName;
   String? _currentOriginalName;
+
+  /// URL the current channel was started with (before any failover/source switch).
+  String? _originalUrl;
+
+  /// Streams that stalled during this viewing session. Auto-failover tries
+  /// every other stream first and only comes back to these once all have failed.
+  final Set<String> _failedUrls = {};
+  Set<String> get failedUrls => Set.unmodifiable(_failedUrls);
   StreamAlternativesService? _alternatives;
   StreamHealthTracker? _healthTracker;
   Timer? _failoverCheckTimer;
@@ -118,7 +126,12 @@ class PlayerService {
   }
 
   VideoController get videoController {
-    _videoController ??= VideoController(player);
+    _videoController ??= VideoController(
+      player,
+      configuration: const VideoControllerConfiguration(
+        enableHardwareAcceleration: false,
+      ),
+    );
     return _videoController!;
   }
 
@@ -145,6 +158,8 @@ class PlayerService {
     _bufferStartTime = null;
     _consecutiveLowBuffer = 0;
     _currentUrl = url;
+    _originalUrl = url;
+    _failedUrls.clear();
     _currentChannelId = channelId;
     _currentEpgChannelId = epgChannelId;
     _currentTvgId = tvgId;
@@ -361,28 +376,79 @@ class PlayerService {
     });
   }
 
-  /// Get failover alternative URLs, preferring manual group URLs over auto-detected.
+  /// Failover candidates: streams that haven't failed yet come first. If every
+  /// other stream has failed this session, returns all of them so failover
+  /// goes round again instead of giving up.
   List<String> _getFailoverAlternatives() {
     if (_currentUrl == null) return [];
+    final all = _candidateUrls();
+    final fresh = all.where((u) => !_failedUrls.contains(u)).toList();
+    return fresh.isNotEmpty ? fresh : all;
+  }
+
+  /// Every other stream that carries the same content, preferring manual group
+  /// URLs over auto-detected ones. The stream the channel started on is always
+  /// a candidate, so failover can wrap back to it.
+  List<String> _candidateUrls() {
+    final current = _currentUrl!;
 
     // Prefer manually-defined failover group URLs
     if (_failoverGroupUrls != null && _failoverGroupUrls!.isNotEmpty) {
-      return _failoverGroupUrls!
-          .where((u) => u != _currentUrl)
-          .toList();
+      return _failoverGroupUrls!.where((u) => u != current).toList();
     }
 
     // Fall back to auto-detected alternatives
     if (_alternatives == null) return [];
-    return _alternatives!.getAlternatives(
-      channelId: _currentChannelId ?? '',
-      epgChannelId: _currentEpgChannelId,
-      tvgId: _currentTvgId,
-      channelName: _currentChannelName,
-      vanityName: _currentVanityName,
-      originalName: _currentOriginalName,
-      excludeUrl: _currentUrl!,
-    );
+    final alts = [
+      ..._alternatives!.getAlternatives(
+        channelId: _currentChannelId ?? '',
+        epgChannelId: _currentEpgChannelId,
+        tvgId: _currentTvgId,
+        channelName: _currentChannelName,
+        vanityName: _currentVanityName,
+        originalName: _currentOriginalName,
+        excludeUrl: current,
+      ),
+    ];
+    final origin = _originalUrl;
+    if (origin != null && origin != current && !alts.contains(origin)) {
+      alts.add(origin);
+    }
+    return alts;
+  }
+
+  /// After an automatic switch: if it wrapped onto a stream already marked
+  /// failed, forget the older failures but keep the one that just stalled.
+  void _noteAutoSwitch(String newUrl, String stalledUrl) {
+    if (_failedUrls.remove(newUrl)) {
+      _failedUrls
+        ..clear()
+        ..add(stalledUrl);
+    }
+  }
+
+  /// Manually switch to a specific stream (source picker). Channel metadata is
+  /// kept, so auto-failover keeps working from the new source.
+  Future<void> switchToUrl(String url) async {
+    if (url.isEmpty || url == _currentUrl) return;
+    _failedUrls.remove(url);
+    _isBuffering = false;
+    _bufferStartTime = null;
+    _consecutiveLowBuffer = 0;
+    _failoverCheckTimer?.cancel();
+    _tracksSub?.cancel();
+    _disposeWarmPlayer();
+    _currentUrl = url;
+    _proxyActive = false;
+    await _streamProxy.stop();
+    await _ensureReady();
+    await player.open(Media(url));
+    await _bufferManager.applyForStream(url, this);
+    _scheduleAudioCheck(url);
+    _startFailoverMonitor();
+
+    _currentUrlController.add(url);
+    lastFailoverChannelId = _alternatives?.channelIdForUrl(url);
   }
 
   /// Start pre-buffering the best alternative stream in a hidden player.
@@ -456,6 +522,9 @@ class PlayerService {
     if (_warmReady && _warmPlayer != null && _warmUrl != null) {
       debugPrint('[Failover] Instant switch to warm-buffered: $_warmUrl');
       final newUrl = _warmUrl!;
+      final stalledUrl = _currentUrl!;
+      _failedUrls.add(stalledUrl);
+      _noteAutoSwitch(newUrl, stalledUrl);
       _consecutiveLowBuffer = 0;
       _failoverCheckTimer?.cancel();
 
@@ -482,6 +551,9 @@ class PlayerService {
     if (alts.isEmpty) return;
 
     final newUrl = alts.first;
+    final stalledUrl = _currentUrl!;
+    _failedUrls.add(stalledUrl);
+    _noteAutoSwitch(newUrl, stalledUrl);
     _consecutiveLowBuffer = 0;
 
     // Switch stream (keep channel metadata — it's the same content)
