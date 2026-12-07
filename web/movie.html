@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -22,8 +22,8 @@
 </head>
 <body>
 <div class="wrap">
-  <div class="bar"><h1 id="title">Loading…</h1><select id="servers" aria-label="Server"></select><button id="retry">Reload</button></div>
-  <div class="stage" id="stage"><div class="msg" id="msg"><b>Connecting…</b></div></div>
+  <div class="bar"><h1 id="title">Loadingâ€¦</h1><select id="servers" aria-label="Server"></select><button id="retry">Reload</button></div>
+  <div class="stage" id="stage"><div class="msg" id="msg"><b>Connectingâ€¦</b></div></div>
   <div class="ad">ad slot</div>
   <div class="ad">ad slot</div>
   <footer><p id="meta"></p><p>Video embedded from third parties. <a href="/dmca">DMCA</a></p></footer>
@@ -31,7 +31,7 @@
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js" defer></script>
 <script>
 const CONFIG = {
-  tmdbKey: "YOUR_TMDB_KEY",
+  tmdbKey: "841edd3151327fe34a6a04a5d994d294",
   proxy: "https://stream-proxy.yourname.workers.dev/?u=",
   sources: [
     { name: "Server 1", type: "iframe", url: "https://vidsrc.to/embed/movie/{id}" },
@@ -48,7 +48,7 @@ function paint(a, b) { msg.innerHTML = ""; const s = document.createElement("b")
 function clear() { clearTimeout(timer); stage.querySelectorAll("iframe,video").forEach(n => n.remove()); }
 function advance(r) {
   if (cur + 1 >= CONFIG.sources.length) return paint("All servers failed", "Try another server above.");
-  cur++; paint("Server " + (cur + 1) + " failed", r || "Switching…"); mount();
+  cur++; paint("Server " + (cur + 1) + " failed", r || "Switchingâ€¦"); mount();
 }
 function mount() {
   clear();
@@ -63,7 +63,7 @@ function mount() {
   f.onerror = () => advance("Could not load.");
   stage.append(f);
 }
-sel.onchange = () => { cur = +sel.value; paint("Switching…"); mount(); };
+sel.onchange = () => { cur = +sel.value; paint("Switchingâ€¦"); mount(); };
 document.getElementById("retry").onclick = mount;
 (async function () {
   if (!id) return paint("No movie id", "Open a link from the catalogue.");
