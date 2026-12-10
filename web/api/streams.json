@@ -1,0 +1,64 @@
+﻿{
+    "generated":  "2026-12-10T20:53:39.5143558Z",
+    "source":  "mybuffstreams.plus",
+    "count":  3,
+    "events":  [
+                   {
+                       "id":  "1490601",
+                       "sport":  "football",
+                       "competition":  "uefa-conference-league",
+                       "competitionName":  "UEFA Conference League",
+                       "slug":  "as-monaco-brighton-and-hove-albion",
+                       "title":  "Brighton \u0026 Hove Albion vs AS Monaco",
+                       "home":  "Brighton \u0026 Hove Albion",
+                       "away":  "AS Monaco",
+                       "page":  "https://mybuffstreams.plus/uefa-conference-league/as-monaco-brighton-and-hove-albion/1490601",
+                       "status":  "HT",
+                       "score":  "1-0",
+                       "streams":  [
+                                       "62276"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62276/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1427630",
+                       "sport":  "football",
+                       "competition":  "uefa-europa-league",
+                       "competitionName":  "UEFA Europa League",
+                       "slug":  "torreense-real-sociedad",
+                       "title":  "Real Sociedad vs Torreense",
+                       "home":  "Real Sociedad",
+                       "away":  "Torreense",
+                       "page":  "https://mybuffstreams.plus/uefa-europa-league/torreense-real-sociedad/1427630",
+                       "status":  "Halftime",
+                       "score":  null,
+                       "streams":  [
+                                       "62280"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62280/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1427517",
+                       "sport":  "football",
+                       "competition":  "uefa-europa-league",
+                       "competitionName":  "UEFA Europa League",
+                       "slug":  "ac-milan-sunderland",
+                       "title":  "AC Milan vs Sunderland",
+                       "home":  "AC Milan",
+                       "away":  "Sunderland",
+                       "page":  "https://mybuffstreams.plus/uefa-europa-league/ac-milan-sunderland/1427517",
+                       "status":  "45\u0027+3\u0027",
+                       "score":  "3-0",
+                       "streams":  [
+                                       "62277"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62277/load-playlist-multi"
+                                    ]
+                   }
+               ]
+}
