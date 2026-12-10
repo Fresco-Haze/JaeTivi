@@ -120,8 +120,9 @@ class EpisodeParams {
 final resolveStreamProvider =
     FutureProvider.family<List<ResolvedStream>, StreamResolveParams>((ref, params) async {
   final repo = await ref.watch(showsRepositoryProvider.future);
-  return repo.resolveStreams(
+ return repo.resolveStreams(
     imdbId: params.imdbId,
+    tmdbId: params.tmdbId,
     season: params.season,
     episode: params.episode,
   );
@@ -129,20 +130,31 @@ final resolveStreamProvider =
 
 class StreamResolveParams {
   final String imdbId;
+  final int? tmdbId;
   final int? season;
   final int? episode;
-  const StreamResolveParams(this.imdbId, {this.season, this.episode});
+  const StreamResolveParams(
+    this.imdbId, {
+    this.tmdbId,
+    this.season,
+    this.episode,
+  });
 
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
       other is StreamResolveParams &&
           imdbId == other.imdbId &&
+          tmdbId == other.tmdbId &&
           season == other.season &&
           episode == other.episode;
 
   @override
-  int get hashCode => imdbId.hashCode ^ (season ?? 0).hashCode ^ (episode ?? 0).hashCode;
+  int get hashCode =>
+      imdbId.hashCode ^
+      (tmdbId ?? 0).hashCode ^
+      (season ?? 0).hashCode ^
+      (episode ?? 0).hashCode;
 }
 
 /// API keys configuration state

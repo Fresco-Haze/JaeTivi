@@ -354,6 +354,8 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
                 child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white),
               )
             : const Icon(Icons.play_arrow),
+
+        
         label: Text(_resolving ? 'Finding stream...' : 'Play'),
         style: ElevatedButton.styleFrom(
           backgroundColor: const Color(0xFF6C5CE7),
@@ -361,6 +363,7 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
           padding: const EdgeInsets.symmetric(vertical: 16),
           textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
         ),
+        
       ),
     );
   }
@@ -397,14 +400,17 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
   }
 
   Future<void> _playContent(Show show) async {
-    if (show.imdbId == null) {
-      _showSnackbar('No IMDB ID available for this title');
+    if (show.imdbId == null && show.tmdbId == null) {
+      _showSnackbar('No ID available for this title');
       return;
     }
     setState(() => _resolving = true);
     try {
       final streams = await ref.read(
-        resolveStreamProvider(StreamResolveParams(show.imdbId!)).future,
+        resolveStreamProvider(StreamResolveParams(
+          show.imdbId ?? '',
+          tmdbId: show.tmdbId,
+        )).future,
       );
       if (streams.isEmpty) {
         _showSnackbar('No streams found on Torrentio');
@@ -420,15 +426,16 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
   }
 
   Future<void> _playEpisode(Show show, Episode episode) async {
-    if (show.imdbId == null) {
-      _showSnackbar('No IMDB ID available');
+    if (show.imdbId == null && show.tmdbId == null) {
+      _showSnackbar('No ID available');
       return;
     }
     setState(() => _resolving = true);
     try {
       final streams = await ref.read(
         resolveStreamProvider(StreamResolveParams(
-          show.imdbId!,
+          show.imdbId ?? '',
+          tmdbId: show.tmdbId,
           season: episode.season,
           episode: episode.number,
         )).future,

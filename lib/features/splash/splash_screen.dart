@@ -129,7 +129,7 @@ class _SplashScreenState extends State<SplashScreen>
     _controller.forward();
     _controller.addStatusListener((status) {
       if (status == AnimationStatus.completed && mounted) {
-        context.go('/');
+        context.go('/shows');
       }
     });
   }

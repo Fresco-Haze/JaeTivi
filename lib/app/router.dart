@@ -9,6 +9,7 @@ import '../features/epg_mapping/epg_mapping_screen.dart';
 import '../features/settings/settings_screen.dart';
 import '../features/settings/debrid_services_screen.dart';
 import '../features/shows/shows_screen.dart';
+import '../features/shows/shows_home_screen.dart';
 import '../features/shows/show_detail_screen.dart';
 import '../features/splash/splash_screen.dart';
 import '../platform/tv/tv_shell.dart';
@@ -69,6 +70,10 @@ GoRouter createRouter() {
     ),
     GoRoute(
       path: '/shows',
+      builder: (context, state) => const ShowsHomeScreen(),
+    ),
+    GoRoute(
+      path: '/shows/browse',
       builder: (context, state) => const ShowsScreen(),
     ),
     GoRoute(

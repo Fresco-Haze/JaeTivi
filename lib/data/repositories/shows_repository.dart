@@ -220,39 +220,57 @@ class ShowsRepository {
     }
   }
 
- /// Free, debrid-less web sources. These are embed pages, not media files,
-  /// so they open in a browser rather than the media_kit player.
-  List<ResolvedStream> _webSources(String imdbId, {int? season, int? episode}) {
+ /// Three known-good embed hosts, tried in order. The first two are
+  /// the same service on separate hosts, so they fail independently.
+  List<ResolvedStream> _webSources(
+    String imdbId,
+    int? tmdbId, {
+    int? season,
+    int? episode,
+  }) {
     final isEp = season != null && episode != null;
-    final path = isEp ? 'tv/$imdbId/$season/$episode' : 'movie/$imdbId';
-    ResolvedStream mk(String label, String url) => ResolvedStream(
-          url: url,
-          filename: '$label — opens in browser',
-          source: 'web',
-          isCached: true,
-        );
-    return [
-      mk('vidsrc.to', 'https://vidsrc.to/embed/$path'),
-      mk('vidsrc.me', isEp
-          ? 'https://vidsrc.me/embed/tv?imdb=$imdbId&season=$season&episode=$episode'
-          : 'https://vidsrc.me/embed/movie?imdb=$imdbId'),
-      mk('vidsrc.xyz', isEp
-          ? 'https://vidsrc.xyz/embed/tv?imdb=$imdbId&season=$season&episode=$episode'
-          : 'https://vidsrc.xyz/embed/movie?imdb=$imdbId'),
-      mk('2embed', 'https://2embed.cc/embed/$imdbId'),
-      mk('embed.su', 'https://embed.su/embed/$path'),
-    ];
+    final out = <ResolvedStream>[];
+
+    void add(String host, String? url) {
+      if (url == null) return;
+      out.add(ResolvedStream(
+        url: url,
+        filename: 'Play ${out.length + 1}',
+        quality: 'web',
+        source: host,
+        isCached: true,
+      ));
+    }
+
+    if (tmdbId != null) {
+      add(
+        'vidfast.pro',
+        isEp
+            ? 'https://vidfast.pro/tv/$tmdbId/$season/$episode'
+            : 'https://vidfast.pro/movie/$tmdbId',
+      );
+    }
+    if (imdbId.isNotEmpty) {
+      final path = isEp ? 'tv/$imdbId/$season/$episode' : 'movie/$imdbId';
+      add('vidsrc.sh', 'https://vidsrc.sh/embed/$path');
+      add('vidsrc.to', 'https://vidsrc.to/embed/$path');
+    }
+    return out;
   }
 
   Future<List<ResolvedStream>> resolveStreams({
     required String imdbId,
+    int? tmdbId,
     int? season,
     int? episode,
   }) async {
     // Free web sources, only when no debrid service is configured
     final webSources = _debrid == null
-        ? _webSources(imdbId, season: season, episode: episode)
+        ? _webSources(imdbId, tmdbId, season: season, episode: episode)
         : <ResolvedStream>[];
+        
+    // No debrid configured — the web embeds are the entire list
+    if (_debrid == null) return webSources;
 
     // Step 1: Search for torrent hashes via Torrentio
     List<TorrentResult> torrents = [];
