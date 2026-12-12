@@ -1,8 +1,28 @@
 ﻿{
-    "generated":  "2026-12-12T12:52:26.5355823Z",
+    "generated":  "2026-12-12T13:02:24.0679501Z",
     "source":  "mybuffstreams.plus",
-    "count":  2,
+    "count":  3,
     "events":  [
+                   {
+                       "id":  "1490690",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "cagliari-venezia",
+                       "title":  "Cagliari vs Venezia",
+                       "home":  "Cagliari",
+                       "away":  "Venezia",
+                       "page":  "https://mybuffstreams.plus/serie-a/cagliari-venezia/1490690",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T17:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62394"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62394/load-playlist-multi"
+                                    ]
+                   },
                    {
                        "id":  "1492959",
                        "sport":  "football",
@@ -44,46 +64,6 @@
                                     ]
                    },
                    {
-                       "id":  "1490691",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "como-bologna",
-                       "title":  "Como vs Bologna",
-                       "home":  "Como",
-                       "away":  "Bologna",
-                       "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1490690",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "cagliari-venezia",
-                       "title":  "Cagliari vs Venezia",
-                       "home":  "Cagliari",
-                       "away":  "Venezia",
-                       "page":  "https://mybuffstreams.plus/serie-a/cagliari-venezia/1490690",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T17:00:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
                        "id":  "1698782",
                        "sport":  "football",
                        "competition":  "mls-playoffs",
@@ -96,6 +76,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-13T05:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490691",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "como-bologna",
+                       "title":  "Como vs Bologna",
+                       "home":  "Como",
+                       "away":  "Bologna",
+                       "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
                        "streams":  [
 
                                    ],
