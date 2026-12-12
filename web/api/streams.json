@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-12T13:32:28.6803101Z",
+    "generated":  "2026-12-12T13:42:31.9656141Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -33,7 +33,7 @@
                        "home":  "Levante UD",
                        "away":  "Deportivo Alavés",
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-alaves-levante-ud/1492959",
-                       "status":  "27\u0027",
+                       "status":  "37\u0027",
                        "score":  "2-0",
                        "startsAt":  "2026-12-12T16:00:00.0000000+03:00",
                        "streams":  [
@@ -104,18 +104,18 @@
                                     ]
                    },
                    {
-                       "id":  "1490695",
+                       "id":  "1698781",
                        "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "sassuolo-lecce",
-                       "title":  "Lecce vs Sassuolo",
-                       "home":  "Lecce",
-                       "away":  "Sassuolo",
-                       "page":  "https://mybuffstreams.plus/serie-a/sassuolo-lecce/1490695",
+                       "competition":  "mls-playoffs",
+                       "competitionName":  "MLS Playoffs",
+                       "slug":  "charlotte-fc-new-england-revolution",
+                       "title":  "New England Revolution vs Charlotte FC",
+                       "home":  "New England Revolution",
+                       "away":  "Charlotte FC",
+                       "page":  "https://mybuffstreams.plus/mls-playoffs/charlotte-fc-new-england-revolution/1698781",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-12T20:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-13T02:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -136,6 +136,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-13T05:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490695",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "sassuolo-lecce",
+                       "title":  "Lecce vs Sassuolo",
+                       "home":  "Lecce",
+                       "away":  "Sassuolo",
+                       "page":  "https://mybuffstreams.plus/serie-a/sassuolo-lecce/1490695",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T20:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -196,6 +216,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491391",
+                       "sport":  "football",
+                       "competition":  "championship",
+                       "competitionName":  "Championship",
+                       "slug":  "bristol-city-west-ham-united",
+                       "title":  "West Ham United vs Bristol City",
+                       "home":  "West Ham United",
+                       "away":  "Bristol City",
+                       "page":  "https://mybuffstreams.plus/championship/bristol-city-west-ham-united/1491391",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -284,46 +324,6 @@
                                     ]
                    },
                    {
-                       "id":  "1492961",
-                       "sport":  "football",
-                       "competition":  "laliga",
-                       "competitionName":  "Laliga",
-                       "slug":  "real-racing-club-real-betis",
-                       "title":  "Real Betis vs Real Racing Club",
-                       "home":  "Real Betis",
-                       "away":  "Real Racing Club",
-                       "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1698781",
-                       "sport":  "football",
-                       "competition":  "mls-playoffs",
-                       "competitionName":  "MLS Playoffs",
-                       "slug":  "charlotte-fc-new-england-revolution",
-                       "title":  "New England Revolution vs Charlotte FC",
-                       "home":  "New England Revolution",
-                       "away":  "Charlotte FC",
-                       "page":  "https://mybuffstreams.plus/mls-playoffs/charlotte-fc-new-england-revolution/1698781",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-13T02:30:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
                        "id":  "1492964",
                        "sport":  "football",
                        "competition":  "laliga",
@@ -344,6 +344,46 @@
                                     ]
                    },
                    {
+                       "id":  "1491386",
+                       "sport":  "football",
+                       "competition":  "championship",
+                       "competitionName":  "Championship",
+                       "slug":  "cardiff-city-southampton",
+                       "title":  "Cardiff City vs Southampton",
+                       "home":  "Cardiff City",
+                       "away":  "Southampton",
+                       "page":  "https://mybuffstreams.plus/championship/cardiff-city-southampton/1491386",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491390",
+                       "sport":  "football",
+                       "competition":  "championship",
+                       "competitionName":  "Championship",
+                       "slug":  "sheffield-united-burnley",
+                       "title":  "Sheffield United vs Burnley",
+                       "home":  "Sheffield United",
+                       "away":  "Burnley",
+                       "page":  "https://mybuffstreams.plus/championship/sheffield-united-burnley/1491390",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
                        "id":  "1492960",
                        "sport":  "football",
                        "competition":  "laliga",
@@ -356,6 +396,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492961",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "real-racing-club-real-betis",
+                       "title":  "Real Betis vs Real Racing Club",
+                       "home":  "Real Betis",
+                       "away":  "Real Racing Club",
+                       "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
