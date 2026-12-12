@@ -52,7 +52,7 @@ function card(e) {
   const sc = e.score ? '<span class="sc">' + esc(e.score) + "</span>" : "";
   const live = /^\d|half|1st|2nd|ht/i.test(e.status || "");
   const st = e.status ? '<span class="st' + (live ? " live" : "") + '">' + esc(clean(e.status)) + "</span>" : "";
-  return '<a class="card" href="/match.html?id=' + encodeURIComponent(e.id) + '">' +
+  return '<a class="card" href="/match?id=' + encodeURIComponent(e.id) + '">' +
     '<span class="team">' + esc(clean(e.home) || "TBD") + "</span>" +
     '<span class="mid">' + sc + st + "</span>" +
     '<span class="team away">' + esc(clean(e.away) || "TBD") + "</span></a>";
@@ -92,3 +92,4 @@ setInterval(load, 60000);
 </script>
 </body>
 </html>
+

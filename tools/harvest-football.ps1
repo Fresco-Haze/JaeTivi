@@ -200,5 +200,6 @@ else {
     Write-Host ("wrote {0} ({1} with streams, {2} total)" -f $Out, $live.Count, $all.Count) -ForegroundColor Green
 }
 
-if ($live.Count -eq 0) { exit 2 } else { exit 0 }
+if ($live.Count -eq 0) { Write-Host "no streams yet (pre-kickoff?)" -ForegroundColor Yellow; exit 0 } else { exit 0 }
+
 
