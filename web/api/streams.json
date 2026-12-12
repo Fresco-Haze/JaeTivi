@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-12T15:52:26.1273349Z",
+    "generated":  "2026-12-12T16:02:28.3099380Z",
     "source":  "mybuffstreams.plus",
     "count":  12,
     "events":  [
@@ -13,7 +13,7 @@
                        "home":  "West Ham United",
                        "away":  "Bristol City",
                        "page":  "https://mybuffstreams.plus/championship/bristol-city-west-ham-united/1491391",
-                       "status":  "1st half",
+                       "status":  "Halftime",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -33,7 +33,7 @@
                        "home":  "Sheffield United",
                        "away":  "Burnley",
                        "page":  "https://mybuffstreams.plus/championship/sheffield-united-burnley/1491390",
-                       "status":  "1st half",
+                       "status":  "Halftime",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -53,7 +53,7 @@
                        "home":  "Cardiff City",
                        "away":  "Southampton",
                        "page":  "https://mybuffstreams.plus/championship/cardiff-city-southampton/1491386",
-                       "status":  "1st half",
+                       "status":  "Halftime",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -64,23 +64,23 @@
                                     ]
                    },
                    {
-                       "id":  "1490690",
+                       "id":  "1490695",
                        "sport":  "football",
                        "competition":  "serie-a",
                        "competitionName":  "Serie A",
-                       "slug":  "cagliari-venezia",
-                       "title":  "Cagliari vs Venezia",
-                       "home":  "Cagliari",
-                       "away":  "Venezia",
-                       "page":  "https://mybuffstreams.plus/serie-a/cagliari-venezia/1490690",
-                       "status":  "90\u0027+3\u0027",
-                       "score":  "0-0",
-                       "startsAt":  "2026-12-12T17:00:00.0000000+03:00",
+                       "slug":  "sassuolo-lecce",
+                       "title":  "Lecce vs Sassuolo",
+                       "home":  "Lecce",
+                       "away":  "Sassuolo",
+                       "page":  "https://mybuffstreams.plus/serie-a/sassuolo-lecce/1490695",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T20:00:00.0000000+03:00",
                        "streams":  [
-                                       "62394"
+                                       "62412"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62394/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62412/load-playlist-multi"
                                     ]
                    },
                    {
@@ -113,8 +113,8 @@
                        "home":  "VfB Stuttgart",
                        "away":  "1. FC Union Berlin",
                        "page":  "https://mybuffstreams.plus/bundesliga/vfb-stuttgart-1-fc-union-berlin/1490707",
-                       "status":  "59\u0027",
-                       "score":  "1-0",
+                       "status":  "71\u0027",
+                       "score":  "2-0",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62397"
@@ -133,8 +133,8 @@
                        "home":  "Borussia Dortmund",
                        "away":  "FC Augsburg",
                        "page":  "https://mybuffstreams.plus/bundesliga/borussia-dortmund-fc-augsburg/1490701",
-                       "status":  "60\u0027",
-                       "score":  "4-1",
+                       "status":  "70\u0027",
+                       "score":  "4-2",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62396"
@@ -193,7 +193,7 @@
                        "home":  "Liverpool FC",
                        "away":  "Leeds United",
                        "page":  "https://mybuffstreams.plus/premier-league/liverpool-fc-leeds-united/1491337",
-                       "status":  "45\u0027+1\u0027",
+                       "status":  "HT",
                        "score":  "0-0",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -213,7 +213,7 @@
                        "home":  "Fulham",
                        "away":  "Brentford",
                        "page":  "https://mybuffstreams.plus/premier-league/brentford-fulham/1491334",
-                       "status":  "45\u0027+1\u0027",
+                       "status":  "HT",
                        "score":  "0-2",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -233,7 +233,7 @@
                        "home":  "Villarreal",
                        "away":  "Rayo Vallecano",
                        "page":  "https://mybuffstreams.plus/laliga/villarreal-rayo-vallecano/1492964",
-                       "status":  "36\u0027",
+                       "status":  "43\u0027",
                        "score":  "1-0",
                        "startsAt":  "2026-12-12T18:15:00.0000000+03:00",
                        "streams":  [
@@ -241,26 +241,6 @@
                                    ],
                        "playlist":  [
                                         "https://chatgpt.hereisman.net/playlist/62401/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1490691",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "como-bologna",
-                       "title":  "Como vs Bologna",
-                       "home":  "Como",
-                       "away":  "Bologna",
-                       "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
                                     ]
                    },
                    {
@@ -296,6 +276,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490691",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "como-bologna",
+                       "title":  "Como vs Bologna",
+                       "home":  "Como",
+                       "away":  "Bologna",
+                       "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -344,46 +344,6 @@
                                     ]
                    },
                    {
-                       "id":  "1698782",
-                       "sport":  "football",
-                       "competition":  "mls-playoffs",
-                       "competitionName":  "MLS Playoffs",
-                       "slug":  "stlouis-city-vancouver-whitecaps",
-                       "title":  "Vancouver Whitecaps vs St.Louis City",
-                       "home":  "Vancouver Whitecaps",
-                       "away":  "St.Louis City",
-                       "page":  "https://mybuffstreams.plus/mls-playoffs/stlouis-city-vancouver-whitecaps/1698782",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-13T05:00:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1490695",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "sassuolo-lecce",
-                       "title":  "Lecce vs Sassuolo",
-                       "home":  "Lecce",
-                       "away":  "Sassuolo",
-                       "page":  "https://mybuffstreams.plus/serie-a/sassuolo-lecce/1490695",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T20:00:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
                        "id":  "1491338",
                        "sport":  "football",
                        "competition":  "premier-league",
@@ -396,6 +356,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1698782",
+                       "sport":  "football",
+                       "competition":  "mls-playoffs",
+                       "competitionName":  "MLS Playoffs",
+                       "slug":  "stlouis-city-vancouver-whitecaps",
+                       "title":  "Vancouver Whitecaps vs St.Louis City",
+                       "home":  "Vancouver Whitecaps",
+                       "away":  "St.Louis City",
+                       "page":  "https://mybuffstreams.plus/mls-playoffs/stlouis-city-vancouver-whitecaps/1698782",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T05:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
