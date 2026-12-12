@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -38,7 +38,9 @@ const CONFIG = {
     { name: "Server 2", type: "hls", url: "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/gear1/prog_index.m3u8" }
   ],
   timeout: 9000,
-  fixtures: "/api/fixtures.json"
+  fixtures: "/api/fixtures.json",
+  streams: "/api/streams.json",
+  maxStreams: 6
 };
 const id = new URLSearchParams(location.search).get("id");
 const stage = document.getElementById("stage"), msg = document.getElementById("msg"), sel = document.getElementById("servers");
@@ -47,16 +49,30 @@ function paint(a, b) { msg.innerHTML = ""; const s = document.createElement("b")
 function clear() { clearTimeout(timer); if (hls) { hls.destroy(); hls = null; } stage.querySelectorAll("iframe,video").forEach(n => n.remove()); }
 function advance(r) {
   if (cur + 1 >= CONFIG.sources.length) return paint("All servers failed", "Reload in a moment.");
-  cur++; paint("Server " + (cur + 1) + " failed", r || "Switching…"); mount();
+  cur++; paint("Server " + (cur + 1) + " failed", r || "Switching..."); mount();
 }
 function mount() {
   clear();
   const s = CONFIG.sources[cur];
   [...sel.options].forEach((o, i) => o.selected = i === cur);
-  timer = setTimeout(() => advance("Timed out."), CONFIG.timeout);
+
+  if (s.type === "iframe") {
+    paint("Connecting...", "Live stream.");
+    timer = setTimeout(() => advance("Timed out."), CONFIG.timeout * 3);
+    const f = document.createElement("iframe");
+    f.src = s.url.replace("{key}", s.key || "");
+    f.allow = "autoplay; fullscreen; encrypted-media; picture-in-picture";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "origin";
+    f.onload = () => { clearTimeout(timer); msg.style.display = "none"; };
+    stage.append(f);
+    return;
+  }
+
   const v = document.createElement("video");
   v.controls = true; v.autoplay = true; v.playsInline = true;
-  const src = CONFIG.proxy + encodeURIComponent(s.url.replace("{key}", match.key));
+  const src = CONFIG.proxy + encodeURIComponent(s.url.replace("{key}", match.key || ""));
+  timer = setTimeout(() => advance("Timed out."), CONFIG.timeout);
   if (window.Hls && Hls.isSupported()) {
     hls = new Hls({ lowLatencyMode: true });
     hls.loadSource(src); hls.attachMedia(v);
@@ -69,18 +85,42 @@ function mount() {
   }
   stage.append(v);
 }
-sel.onchange = () => { cur = +sel.value; paint("Switching…"); mount(); };
+sel.onchange = () => { cur = +sel.value; paint("Switching..."); mount(); };
 document.getElementById("retry").onclick = mount;
 (async function () {
   if (!id) return paint("No match id", "Open a link from the fixtures grid.");
-  CONFIG.sources.forEach((s, i) => { const o = document.createElement("option"); o.value = i; o.textContent = s.name; sel.append(o); });
-  try { const all = await fetch(CONFIG.fixtures).then(r => r.json()); match = all.find(m => String(m.id) === id); } catch {}
-  if (!match) return paint("Match not found", "It may have finished.");
+
+  let pool = null;
+  try { pool = await fetch(CONFIG.streams).then(r => r.json()); } catch {}
+  if (pool && Array.isArray(pool.events)) match = pool.events.find(m => String(m.id) === id);
+
+  if (!match) {
+    try { const all = await fetch(CONFIG.fixtures).then(r => r.json()); match = all.find(m => String(m.id) === id); } catch {}
+  }
+  if (!match) return paint("Match not found", "It may have finished, or not started yet.");
+
   document.title = match.home + " vs " + match.away;
   document.getElementById("title").textContent = document.title;
-  document.getElementById("meta").textContent = new Date(match.ko).toLocaleString() + " · " + (match.comp || "");
+  document.getElementById("meta").textContent = [
+    match.ko ? new Date(match.ko).toLocaleString() : (match.status || "Live"),
+    match.comp || match.competitionName || ""
+  ].filter(Boolean).join(" \u00b7 ");
+
+  const streams = (Array.isArray(match.streams) ? match.streams : match.streams ? [match.streams] : [])
+    .filter(Boolean).slice(0, CONFIG.maxStreams);
+  if (streams.length) {
+    CONFIG.sources.unshift(...streams.map((sid, i) => ({
+      name: streams.length > 1 ? "Stream " + (i + 1) : "Stream",
+      type: "iframe",
+      key: sid,
+      url: "https://gooz.aapmains.net/new-stream-embed/{key}"
+    })));
+  }
+
+  CONFIG.sources.forEach((s, i) => { const o = document.createElement("option"); o.value = i; o.textContent = s.name; sel.append(o); });
   mount();
 })();
 </script>
 </body>
 </html>
+

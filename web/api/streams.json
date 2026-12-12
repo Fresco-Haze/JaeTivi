@@ -1,63 +1,291 @@
 ﻿{
-    "generated":  "2026-12-10T20:53:39.5143558Z",
+    "generated":  "2026-12-12T07:30:01.7521101Z",
     "source":  "mybuffstreams.plus",
-    "count":  3,
+    "count":  0,
     "events":  [
                    {
-                       "id":  "1490601",
+                       "id":  "1490695",
                        "sport":  "football",
-                       "competition":  "uefa-conference-league",
-                       "competitionName":  "UEFA Conference League",
-                       "slug":  "as-monaco-brighton-and-hove-albion",
-                       "title":  "Brighton \u0026 Hove Albion vs AS Monaco",
-                       "home":  "Brighton \u0026 Hove Albion",
-                       "away":  "AS Monaco",
-                       "page":  "https://mybuffstreams.plus/uefa-conference-league/as-monaco-brighton-and-hove-albion/1490601",
-                       "status":  "HT",
-                       "score":  "1-0",
-                       "streams":  [
-                                       "62276"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62276/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1427630",
-                       "sport":  "football",
-                       "competition":  "uefa-europa-league",
-                       "competitionName":  "UEFA Europa League",
-                       "slug":  "torreense-real-sociedad",
-                       "title":  "Real Sociedad vs Torreense",
-                       "home":  "Real Sociedad",
-                       "away":  "Torreense",
-                       "page":  "https://mybuffstreams.plus/uefa-europa-league/torreense-real-sociedad/1427630",
-                       "status":  "Halftime",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "sassuolo-lecce",
+                       "title":  "Lecce vs Sassuolo",
+                       "home":  "Lecce",
+                       "away":  "Sassuolo",
+                       "page":  "https://mybuffstreams.plus/serie-a/sassuolo-lecce/1490695",
+                       "status":  null,
                        "score":  null,
                        "streams":  [
-                                       "62280"
+
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62280/load-playlist-multi"
+
                                     ]
                    },
                    {
-                       "id":  "1427517",
+                       "id":  "1490690",
                        "sport":  "football",
-                       "competition":  "uefa-europa-league",
-                       "competitionName":  "UEFA Europa League",
-                       "slug":  "ac-milan-sunderland",
-                       "title":  "AC Milan vs Sunderland",
-                       "home":  "AC Milan",
-                       "away":  "Sunderland",
-                       "page":  "https://mybuffstreams.plus/uefa-europa-league/ac-milan-sunderland/1427517",
-                       "status":  "45\u0027+3\u0027",
-                       "score":  "3-0",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "cagliari-venezia",
+                       "title":  "Cagliari vs Venezia",
+                       "home":  "Cagliari",
+                       "away":  "Venezia",
+                       "page":  "https://mybuffstreams.plus/serie-a/cagliari-venezia/1490690",
+                       "status":  null,
+                       "score":  null,
                        "streams":  [
-                                       "62277"
+
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62277/load-playlist-multi"
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492961",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "real-racing-club-real-betis",
+                       "title":  "Real Betis vs Real Racing Club",
+                       "home":  "Real Betis",
+                       "away":  "Real Racing Club",
+                       "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490691",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "como-bologna",
+                       "title":  "Como vs Bologna",
+                       "home":  "Como",
+                       "away":  "Bologna",
+                       "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490702",
+                       "sport":  "football",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "eintracht-frankfurt-borussia-mgladbach",
+                       "title":  "Borussia M\u0027gladbach vs Eintracht Frankfurt",
+                       "home":  "Borussia M\u0027gladbach",
+                       "away":  "Eintracht Frankfurt",
+                       "page":  "https://mybuffstreams.plus/bundesliga/eintracht-frankfurt-borussia-mgladbach/1490702",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490707",
+                       "sport":  "football",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "vfb-stuttgart-1-fc-union-berlin",
+                       "title":  "VfB Stuttgart vs 1. FC Union Berlin",
+                       "home":  "VfB Stuttgart",
+                       "away":  "1. FC Union Berlin",
+                       "page":  "https://mybuffstreams.plus/bundesliga/vfb-stuttgart-1-fc-union-berlin/1490707",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490701",
+                       "sport":  "football",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "borussia-dortmund-fc-augsburg",
+                       "title":  "Borussia Dortmund vs FC Augsburg",
+                       "home":  "Borussia Dortmund",
+                       "away":  "FC Augsburg",
+                       "page":  "https://mybuffstreams.plus/bundesliga/borussia-dortmund-fc-augsburg/1490701",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492960",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "malaga-cf-fc-barcelona",
+                       "title":  "Málaga CF vs FC Barcelona",
+                       "home":  "Málaga CF",
+                       "away":  "FC Barcelona",
+                       "page":  "https://mybuffstreams.plus/laliga/malaga-cf-fc-barcelona/1492960",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491337",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "liverpool-fc-leeds-united",
+                       "title":  "Liverpool FC vs Leeds United",
+                       "home":  "Liverpool FC",
+                       "away":  "Leeds United",
+                       "page":  "https://mybuffstreams.plus/premier-league/liverpool-fc-leeds-united/1491337",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491336",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "newcastle-united-ipswich-town",
+                       "title":  "Ipswich Town vs Newcastle United",
+                       "home":  "Ipswich Town",
+                       "away":  "Newcastle United",
+                       "page":  "https://mybuffstreams.plus/premier-league/newcastle-united-ipswich-town/1491336",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491334",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "brentford-fulham",
+                       "title":  "Fulham vs Brentford",
+                       "home":  "Fulham",
+                       "away":  "Brentford",
+                       "page":  "https://mybuffstreams.plus/premier-league/brentford-fulham/1491334",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491338",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "chelsea-manchester-city",
+                       "title":  "Manchester City vs Chelsea",
+                       "home":  "Manchester City",
+                       "away":  "Chelsea",
+                       "page":  "https://mybuffstreams.plus/premier-league/chelsea-manchester-city/1491338",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492964",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "villarreal-rayo-vallecano",
+                       "title":  "Villarreal vs Rayo Vallecano",
+                       "home":  "Villarreal",
+                       "away":  "Rayo Vallecano",
+                       "page":  "https://mybuffstreams.plus/laliga/villarreal-rayo-vallecano/1492964",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492959",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "deportivo-alaves-levante-ud",
+                       "title":  "Levante UD vs Deportivo Alavés",
+                       "home":  "Levante UD",
+                       "away":  "Deportivo Alavés",
+                       "page":  "https://mybuffstreams.plus/laliga/deportivo-alaves-levante-ud/1492959",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491345",
+                       "sport":  "football",
+                       "competition":  "ligue-1",
+                       "competitionName":  "Ligue 1",
+                       "slug":  "paris-fc-paris-saint-germain",
+                       "title":  "Paris Saint-Germain vs Paris FC",
+                       "home":  "Paris Saint-Germain",
+                       "away":  "Paris FC",
+                       "page":  "https://mybuffstreams.plus/ligue-1/paris-fc-paris-saint-germain/1491345",
+                       "status":  null,
+                       "score":  null,
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
                                     ]
                    }
                ]
