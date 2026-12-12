@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Football</title>
+<style>
+  :root{--bg:#0d0f13;--panel:#161a22;--line:#242b38;--fg:#e8eaef;--dim:#8b94a6;--acc:#ff8c42;--live:#e33}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+  .wrap{max-width:1100px;margin:0 auto;padding:16px}
+  header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
+  header h1{font-size:20px;margin:0;flex:1}
+  header a{color:var(--dim);font-size:13px;text-decoration:none}
+  header a:hover{color:var(--fg)}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin:26px 0 10px;font-weight:600}
+  .card{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;text-decoration:none;color:inherit;margin-bottom:10px;transition:border-color .15s}
+  .card:hover{border-color:var(--acc)}
+  .team{font-weight:600}
+  .team.away{text-align:right}
+  .mid{text-align:center;font-size:12px;color:var(--dim);min-width:72px}
+  .mid .sc{display:block;font-size:17px;color:var(--fg);font-weight:700;letter-spacing:.04em}
+  .mid .st{display:block;margin-top:2px}
+  .st.live{color:var(--live);font-weight:600}
+  .st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-right:5px;vertical-align:middle;animation:p 1.4s infinite}
+  @keyframes p{50%{opacity:.25}}
+  .empty{color:var(--dim);padding:40px 0;text-align:center}
+  footer{color:var(--dim);font-size:12px;border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+  footer a{color:var(--dim)}
+  @media(max-width:520px){.card{grid-template-columns:1fr;gap:6px;text-align:center}.team.away{text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Live Football</h1>
+    <a href="/">Home</a>
+    <a href="#" id="re">Refresh</a>
+    <span id="stamp" style="color:var(--dim);font-size:12px"></span>
+  </header>
+  <div id="out"><div class="empty">Loading...</div></div>
+  <footer><p>Streams embedded from third parties. <a href="/dmca">DMCA</a></p></footer>
+</div>
+<script>
+const out = document.getElementById("out");
+let busy = false;
+
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function clean(s) { return String(s == null ? "" : s).replace(/&#0?39;/g, "'").replace(/&amp;/g, "&").trim(); }
+
+function card(e) {
+  const sc = e.score ? '<span class="sc">' + esc(e.score) + "</span>" : "";
+  const live = /^\d|half|1st|2nd|ht/i.test(e.status || "");
+  const st = e.status ? '<span class="st' + (live ? " live" : "") + '">' + esc(clean(e.status)) + "</span>" : "";
+  return '<a class="card" href="/match.html?id=' + encodeURIComponent(e.id) + '">' +
+    '<span class="team">' + esc(clean(e.home) || "TBD") + "</span>" +
+    '<span class="mid">' + sc + st + "</span>" +
+    '<span class="team away">' + esc(clean(e.away) || "TBD") + "</span></a>";
+}
+
+async function load() {
+  if (busy) return;
+  busy = true;
+  try {
+    const r = await fetch("/api/streams.json?t=" + Date.now(), { cache: "no-store" });
+    const data = await r.json();
+    const events = (data.events || []).filter(e => e && (e.streams || []).length);
+    document.getElementById("stamp").textContent = events.length + " live";
+    if (!events.length) {
+      out.innerHTML = '<div class="empty">No live football right now. Check back at kickoff.</div>';
+    } else {
+      const groups = new Map();
+      for (const e of events) {
+        const k = clean(e.competitionName) || clean(e.competition) || "Other";
+        if (!groups.has(k)) groups.set(k, []);
+        groups.get(k).push(e);
+      }
+      out.innerHTML = [...groups].map(([k, list]) =>
+        "<h2>" + esc(k) + "</h2>" + list.map(card).join("")
+      ).join("");
+    }
+  } catch {
+    out.innerHTML = '<div class="empty">Could not load fixtures.</div>';
+  } finally {
+    busy = false;
+  }
+}
+
+document.getElementById("re").onclick = e => { e.preventDefault(); load(); };
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
