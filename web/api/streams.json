@@ -1,7 +1,7 @@
 ﻿{
-    "generated":  "2026-12-12T15:02:28.8038121Z",
+    "generated":  "2026-12-12T15:12:27.3635763Z",
     "source":  "mybuffstreams.plus",
-    "count":  12,
+    "count":  11,
     "events":  [
                    {
                        "id":  "1491391",
@@ -13,7 +13,7 @@
                        "home":  "West Ham United",
                        "away":  "Bristol City",
                        "page":  "https://mybuffstreams.plus/championship/bristol-city-west-ham-united/1491391",
-                       "status":  null,
+                       "status":  "1st half",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -33,7 +33,7 @@
                        "home":  "Sheffield United",
                        "away":  "Burnley",
                        "page":  "https://mybuffstreams.plus/championship/sheffield-united-burnley/1491390",
-                       "status":  null,
+                       "status":  "1st half",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -53,7 +53,7 @@
                        "home":  "Cardiff City",
                        "away":  "Southampton",
                        "page":  "https://mybuffstreams.plus/championship/cardiff-city-southampton/1491386",
-                       "status":  null,
+                       "status":  "1st half",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -73,7 +73,7 @@
                        "home":  "Cagliari",
                        "away":  "Venezia",
                        "page":  "https://mybuffstreams.plus/serie-a/cagliari-venezia/1490690",
-                       "status":  "HT",
+                       "status":  "55\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-12T17:00:00.0000000+03:00",
                        "streams":  [
@@ -113,8 +113,8 @@
                        "home":  "VfB Stuttgart",
                        "away":  "1. FC Union Berlin",
                        "page":  "https://mybuffstreams.plus/bundesliga/vfb-stuttgart-1-fc-union-berlin/1490707",
-                       "status":  "29\u0027",
-                       "score":  "0-0",
+                       "status":  "36\u0027",
+                       "score":  "1-0",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62397"
@@ -133,54 +133,14 @@
                        "home":  "Borussia Dortmund",
                        "away":  "FC Augsburg",
                        "page":  "https://mybuffstreams.plus/bundesliga/borussia-dortmund-fc-augsburg/1490701",
-                       "status":  "30\u0027",
-                       "score":  "2-0",
+                       "status":  "41\u0027",
+                       "score":  "3-0",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62396"
                                    ],
                        "playlist":  [
                                         "https://chatgpt.hereisman.net/playlist/62396/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1492959",
-                       "sport":  "football",
-                       "competition":  "laliga",
-                       "competitionName":  "Laliga",
-                       "slug":  "deportivo-alaves-levante-ud",
-                       "title":  "Levante UD vs Deportivo Alavés",
-                       "home":  "Levante UD",
-                       "away":  "Deportivo Alavés",
-                       "page":  "https://mybuffstreams.plus/laliga/deportivo-alaves-levante-ud/1492959",
-                       "status":  "90\u0027+9\u0027",
-                       "score":  "3-2",
-                       "startsAt":  "2026-12-12T16:00:00.0000000+03:00",
-                       "streams":  [
-                                       "62393"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62393/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1491336",
-                       "sport":  "football",
-                       "competition":  "premier-league",
-                       "competitionName":  "Premier League",
-                       "slug":  "newcastle-united-ipswich-town",
-                       "title":  "Ipswich Town vs Newcastle United",
-                       "home":  "Ipswich Town",
-                       "away":  "Newcastle United",
-                       "page":  "https://mybuffstreams.plus/premier-league/newcastle-united-ipswich-town/1491336",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
-                       "streams":  [
-                                       "62398"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62398/load-playlist-multi"
                                     ]
                    },
                    {
@@ -193,8 +153,8 @@
                        "home":  "Liverpool FC",
                        "away":  "Leeds United",
                        "page":  "https://mybuffstreams.plus/premier-league/liverpool-fc-leeds-united/1491337",
-                       "status":  null,
-                       "score":  null,
+                       "status":  "7\u0027",
+                       "score":  "0-0",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
                                        "62400"
@@ -204,23 +164,23 @@
                                     ]
                    },
                    {
-                       "id":  "1491334",
+                       "id":  "1491336",
                        "sport":  "football",
                        "competition":  "premier-league",
                        "competitionName":  "Premier League",
-                       "slug":  "brentford-fulham",
-                       "title":  "Fulham vs Brentford",
-                       "home":  "Fulham",
-                       "away":  "Brentford",
-                       "page":  "https://mybuffstreams.plus/premier-league/brentford-fulham/1491334",
-                       "status":  null,
-                       "score":  null,
+                       "slug":  "newcastle-united-ipswich-town",
+                       "title":  "Ipswich Town vs Newcastle United",
+                       "home":  "Ipswich Town",
+                       "away":  "Newcastle United",
+                       "page":  "https://mybuffstreams.plus/premier-league/newcastle-united-ipswich-town/1491336",
+                       "status":  "7\u0027",
+                       "score":  "0-3",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
-                                       "62399"
+                                       "62398"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62399/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62398/load-playlist-multi"
                                     ]
                    },
                    {
@@ -244,6 +204,26 @@
                                     ]
                    },
                    {
+                       "id":  "1491334",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "brentford-fulham",
+                       "title":  "Fulham vs Brentford",
+                       "home":  "Fulham",
+                       "away":  "Brentford",
+                       "page":  "https://mybuffstreams.plus/premier-league/brentford-fulham/1491334",
+                       "status":  "6\u0027",
+                       "score":  "0-1",
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62399"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62399/load-playlist-multi"
+                                    ]
+                   },
+                   {
                        "id":  "1490691",
                        "sport":  "football",
                        "competition":  "serie-a",
@@ -264,6 +244,26 @@
                                     ]
                    },
                    {
+                       "id":  "1492961",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "real-racing-club-real-betis",
+                       "title":  "Real Betis vs Real Racing Club",
+                       "home":  "Real Betis",
+                       "away":  "Real Racing Club",
+                       "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
                        "id":  "1490702",
                        "sport":  "football",
                        "competition":  "bundesliga",
@@ -273,26 +273,6 @@
                        "home":  "Borussia M\u0027gladbach",
                        "away":  "Eintracht Frankfurt",
                        "page":  "https://mybuffstreams.plus/bundesliga/eintracht-frankfurt-borussia-mgladbach/1490702",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1492960",
-                       "sport":  "football",
-                       "competition":  "laliga",
-                       "competitionName":  "Laliga",
-                       "slug":  "malaga-cf-fc-barcelona",
-                       "title":  "Málaga CF vs FC Barcelona",
-                       "home":  "Málaga CF",
-                       "away":  "FC Barcelona",
-                       "page":  "https://mybuffstreams.plus/laliga/malaga-cf-fc-barcelona/1492960",
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
@@ -344,18 +324,18 @@
                                     ]
                    },
                    {
-                       "id":  "1492961",
+                       "id":  "1492960",
                        "sport":  "football",
                        "competition":  "laliga",
                        "competitionName":  "Laliga",
-                       "slug":  "real-racing-club-real-betis",
-                       "title":  "Real Betis vs Real Racing Club",
-                       "home":  "Real Betis",
-                       "away":  "Real Racing Club",
-                       "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
+                       "slug":  "malaga-cf-fc-barcelona",
+                       "title":  "Málaga CF vs FC Barcelona",
+                       "home":  "Málaga CF",
+                       "away":  "FC Barcelona",
+                       "page":  "https://mybuffstreams.plus/laliga/malaga-cf-fc-barcelona/1492960",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
