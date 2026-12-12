@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-12T16:02:28.3099380Z",
+    "generated":  "2026-12-12T16:12:20.6767871Z",
     "source":  "mybuffstreams.plus",
     "count":  12,
     "events":  [
@@ -13,7 +13,7 @@
                        "home":  "West Ham United",
                        "away":  "Bristol City",
                        "page":  "https://mybuffstreams.plus/championship/bristol-city-west-ham-united/1491391",
-                       "status":  "Halftime",
+                       "status":  "2nd half",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -33,7 +33,7 @@
                        "home":  "Sheffield United",
                        "away":  "Burnley",
                        "page":  "https://mybuffstreams.plus/championship/sheffield-united-burnley/1491390",
-                       "status":  "Halftime",
+                       "status":  "2nd half",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -53,7 +53,7 @@
                        "home":  "Cardiff City",
                        "away":  "Southampton",
                        "page":  "https://mybuffstreams.plus/championship/cardiff-city-southampton/1491386",
-                       "status":  "Halftime",
+                       "status":  "2nd half",
                        "score":  null,
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -93,7 +93,7 @@
                        "home":  "Al-Nassr",
                        "away":  "Al-Shabab",
                        "page":  "https://mybuffstreams.plus/saudi-pro-league/al-shabab-al-nassr/1698790",
-                       "status":  null,
+                       "status":  "1st half",
                        "score":  null,
                        "startsAt":  "2026-12-12T19:00:00.0000000+03:00",
                        "streams":  [
@@ -113,8 +113,8 @@
                        "home":  "VfB Stuttgart",
                        "away":  "1. FC Union Berlin",
                        "page":  "https://mybuffstreams.plus/bundesliga/vfb-stuttgart-1-fc-union-berlin/1490707",
-                       "status":  "71\u0027",
-                       "score":  "2-0",
+                       "status":  "81\u0027",
+                       "score":  "2-1",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62397"
@@ -133,7 +133,7 @@
                        "home":  "Borussia Dortmund",
                        "away":  "FC Augsburg",
                        "page":  "https://mybuffstreams.plus/bundesliga/borussia-dortmund-fc-augsburg/1490701",
-                       "status":  "70\u0027",
+                       "status":  "80\u0027",
                        "score":  "4-2",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
@@ -173,7 +173,7 @@
                        "home":  "Ipswich Town",
                        "away":  "Newcastle United",
                        "page":  "https://mybuffstreams.plus/premier-league/newcastle-united-ipswich-town/1491336",
-                       "status":  "HT",
+                       "status":  "49\u0027",
                        "score":  "0-3",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -193,7 +193,7 @@
                        "home":  "Liverpool FC",
                        "away":  "Leeds United",
                        "page":  "https://mybuffstreams.plus/premier-league/liverpool-fc-leeds-united/1491337",
-                       "status":  "HT",
+                       "status":  "50\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -213,7 +213,7 @@
                        "home":  "Fulham",
                        "away":  "Brentford",
                        "page":  "https://mybuffstreams.plus/premier-league/brentford-fulham/1491334",
-                       "status":  "HT",
+                       "status":  "49\u0027",
                        "score":  "0-2",
                        "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
@@ -233,7 +233,7 @@
                        "home":  "Villarreal",
                        "away":  "Rayo Vallecano",
                        "page":  "https://mybuffstreams.plus/laliga/villarreal-rayo-vallecano/1492964",
-                       "status":  "43\u0027",
+                       "status":  "HT",
                        "score":  "1-0",
                        "startsAt":  "2026-12-12T18:15:00.0000000+03:00",
                        "streams":  [
