@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-12T14:52:30.9771248Z",
+    "generated":  "2026-12-12T15:02:28.8038121Z",
     "source":  "mybuffstreams.plus",
     "count":  12,
     "events":  [
@@ -113,7 +113,7 @@
                        "home":  "VfB Stuttgart",
                        "away":  "1. FC Union Berlin",
                        "page":  "https://mybuffstreams.plus/bundesliga/vfb-stuttgart-1-fc-union-berlin/1490707",
-                       "status":  "20\u0027",
+                       "status":  "29\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
@@ -133,8 +133,8 @@
                        "home":  "Borussia Dortmund",
                        "away":  "FC Augsburg",
                        "page":  "https://mybuffstreams.plus/bundesliga/borussia-dortmund-fc-augsburg/1490701",
-                       "status":  "21\u0027",
-                       "score":  "1-0",
+                       "status":  "30\u0027",
+                       "score":  "2-0",
                        "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62396"
@@ -153,7 +153,7 @@
                        "home":  "Levante UD",
                        "away":  "Deportivo Alavés",
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-alaves-levante-ud/1492959",
-                       "status":  "90\u0027",
+                       "status":  "90\u0027+9\u0027",
                        "score":  "3-2",
                        "startsAt":  "2026-12-12T16:00:00.0000000+03:00",
                        "streams":  [
