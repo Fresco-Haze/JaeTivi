@@ -46,6 +46,12 @@ const id = new URLSearchParams(location.search).get("id");
 const stage = document.getElementById("stage"), msg = document.getElementById("msg"), sel = document.getElementById("servers");
 let cur = 0, timer = null, hls = null, match = null;
 function paint(a, b) { msg.innerHTML = ""; const s = document.createElement("b"); s.textContent = a; msg.append(s, document.createTextNode(b || "")); msg.style.display = "grid"; }
+function when(iso) {
+  const d = new Date(iso) - new Date();
+  if (!(d > 0)) return "soon";
+  const h = Math.floor(d / 36e5), n = Math.round((d % 36e5) / 6e4);
+  return h ? "in " + h + "h " + n + "m" : "in " + n + "m";
+}
 function clear() { clearTimeout(timer); if (hls) { hls.destroy(); hls = null; } stage.querySelectorAll("iframe,video").forEach(n => n.remove()); }
 function advance(r) {
   if (cur + 1 >= CONFIG.sources.length) return paint("All servers failed", "Reload in a moment.");
@@ -117,10 +123,18 @@ document.getElementById("retry").onclick = mount;
     })));
   }
 
+  if (!streams.length) {
+    if (match.startsAt && new Date(match.startsAt) > new Date()) {
+      return paint("Kickoff " + when(match.startsAt), "Streams appear around kickoff. Reload then.");
+    }
+    return paint(match.startsAt ? "Stream not published" : "No stream yet", "Try Reload in a moment.");
+  }
+
   CONFIG.sources.forEach((s, i) => { const o = document.createElement("option"); o.value = i; o.textContent = s.name; sel.append(o); });
   mount();
 })();
 </script>
 </body>
 </html>
+
 

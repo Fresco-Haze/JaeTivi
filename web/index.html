@@ -33,7 +33,8 @@
 (async function () {
   const grid = document.getElementById("grid"), sub = document.getElementById("sub");
   try {
-    const all = await fetch("/api/fixtures.json").then(r => r.json());
+    const data = await fetch("/api/streams.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json());
+    const all = data.events || [];
     if (!all.length) { sub.textContent = "No matches today."; return; }
     sub.textContent = all.length + " matches";
     all.forEach(m => {
@@ -41,12 +42,14 @@
       a.className = "card"; a.href = "/match?id=" + encodeURIComponent(m.id);
       const b = document.createElement("b"); b.textContent = m.home + " vs " + m.away;
       const s = document.createElement("span");
-      s.textContent = new Date(m.ko).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}) + " · " + (m.comp || "");
+      s.textContent = (m.startsAt ? new Date(m.startsAt).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}) : (m.status || "Live")) + " · " + (m.competitionName || m.comp || "");
       a.append(b, s); grid.append(a);
     });
   } catch { sub.textContent = "Could not load fixtures."; }
+  setInterval(() => location.reload(), 120000);
 })();
 </script>
 </body>
 </html>
+
 

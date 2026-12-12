@@ -108,6 +108,7 @@ foreach ($url in $Listing) {
                 page            = "https://mybuffstreams.plus/$comp/$slug/$id"
                 status          = $null
                 score           = $null
+                startsAt        = $null
                 streams         = @()
                 playlist        = @()
             }
@@ -153,6 +154,11 @@ foreach ($e in $all) {
 
         $scores = [regex]::Matches($html, 'class="score">(\d+)<')
         if ($scores.Count -eq 2) { $e.score = "$($scores[0].Groups[1].Value)-$($scores[1].Groups[1].Value)" }
+
+        $cd = [regex]::Match($html, 'countDownDate\s*=\s*(\d+)')
+        if ($cd.Success) {
+            $e.startsAt = ([datetime]'1970-01-01T00:00:00Z').AddSeconds([int64]$cd.Groups[1].Value).ToString('o')
+        }
 
         $e.streams  = @(Get-StreamIds -Html $html)
         $e.playlist = @($e.streams | ForEach-Object { "https://chatgpt.hereisman.net/playlist/$_/load-playlist-multi" })
@@ -201,5 +207,6 @@ else {
 }
 
 if ($live.Count -eq 0) { Write-Host "no streams yet (pre-kickoff?)" -ForegroundColor Yellow; exit 0 } else { exit 0 }
+
 
 

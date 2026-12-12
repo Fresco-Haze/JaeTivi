@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-12T07:32:38.6129051Z",
+    "generated":  "2026-12-12T07:44:52.7886084Z",
     "source":  "mybuffstreams.plus",
     "count":  0,
     "events":  [
@@ -15,6 +15,7 @@
                        "page":  "https://mybuffstreams.plus/serie-a/sassuolo-lecce/1490695",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T20:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -34,6 +35,7 @@
                        "page":  "https://mybuffstreams.plus/serie-a/cagliari-venezia/1490690",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T17:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -53,6 +55,7 @@
                        "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -72,6 +75,7 @@
                        "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -91,6 +95,7 @@
                        "page":  "https://mybuffstreams.plus/bundesliga/eintracht-frankfurt-borussia-mgladbach/1490702",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -110,6 +115,7 @@
                        "page":  "https://mybuffstreams.plus/bundesliga/vfb-stuttgart-1-fc-union-berlin/1490707",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -129,6 +135,7 @@
                        "page":  "https://mybuffstreams.plus/bundesliga/borussia-dortmund-fc-augsburg/1490701",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T17:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -148,6 +155,7 @@
                        "page":  "https://mybuffstreams.plus/laliga/malaga-cf-fc-barcelona/1492960",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -167,6 +175,7 @@
                        "page":  "https://mybuffstreams.plus/premier-league/liverpool-fc-leeds-united/1491337",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -186,6 +195,7 @@
                        "page":  "https://mybuffstreams.plus/premier-league/newcastle-united-ipswich-town/1491336",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -205,6 +215,7 @@
                        "page":  "https://mybuffstreams.plus/premier-league/brentford-fulham/1491334",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T18:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -224,6 +235,7 @@
                        "page":  "https://mybuffstreams.plus/premier-league/chelsea-manchester-city/1491338",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T20:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -243,6 +255,7 @@
                        "page":  "https://mybuffstreams.plus/laliga/villarreal-rayo-vallecano/1492964",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T18:15:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -262,6 +275,7 @@
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-alaves-levante-ud/1492959",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T16:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -281,6 +295,7 @@
                        "page":  "https://mybuffstreams.plus/ligue-1/paris-fc-paris-saint-germain/1491345",
                        "status":  null,
                        "score":  null,
+                       "startsAt":  "2026-12-12T19:15:00.0000000+03:00",
                        "streams":  [
 
                                    ],
