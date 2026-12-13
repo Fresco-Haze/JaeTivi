@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-13T15:44:11.2138909Z",
+    "generated":  "2026-12-13T15:46:10.9428198Z",
     "source":  "mybuffstreams.plus",
     "count":  8,
     "events":  [
@@ -13,7 +13,7 @@
                        "home":  "Deportivo de A Coruña",
                        "away":  "Athletic Club",
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-de-la-coruna-athletic-club/1492956",
-                       "status":  "21\u0027",
+                       "status":  "27\u0027",
                        "score":  "1-0",
                        "startsAt":  "2026-12-13T18:15:00.0000000+03:00",
                        "streams":  [
@@ -33,7 +33,7 @@
                        "home":  "Inter",
                        "away":  "Torino",
                        "page":  "https://mybuffstreams.plus/serie-a/inter-torino/1490692",
-                       "status":  "82\u0027",
+                       "status":  "87\u0027",
                        "score":  "2-3",
                        "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
                        "streams":  [
@@ -53,7 +53,7 @@
                        "home":  "1. FSV Mainz 05",
                        "away":  "SC Freiburg",
                        "page":  "https://mybuffstreams.plus/bundesliga/1-fsv-mainz-05-sc-freiburg/1490700",
-                       "status":  "51\u0027",
+                       "status":  "56\u0027",
                        "score":  "1-2",
                        "startsAt":  "2026-12-13T17:30:00.0000000+03:00",
                        "streams":  [
@@ -93,7 +93,7 @@
                        "home":  "Brighton \u0026 Hove Albion",
                        "away":  "Everton",
                        "page":  "https://mybuffstreams.plus/premier-league/everton-brighton-and-hove-albion/1491331",
-                       "status":  "81\u0027",
+                       "status":  "85\u0027",
                        "score":  "2-1",
                        "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
                        "streams":  [
@@ -113,7 +113,7 @@
                        "home":  "Arsenal",
                        "away":  "Bournemouth",
                        "page":  "https://mybuffstreams.plus/premier-league/bournemouth-arsenal/1491330",
-                       "status":  "83\u0027",
+                       "status":  "87\u0027",
                        "score":  "4-1",
                        "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
                        "streams":  [
@@ -153,7 +153,7 @@
                        "home":  "Sunderland",
                        "away":  "Nottingham Forest",
                        "page":  "https://mybuffstreams.plus/premier-league/sunderland-nottingham-forest/1491339",
-                       "status":  "81\u0027",
+                       "status":  "85\u0027",
                        "score":  "2-2",
                        "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
                        "streams":  [
