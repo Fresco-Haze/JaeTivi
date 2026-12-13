@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-13T16:37:12.8265377Z",
+    "generated":  "2026-12-13T16:47:14.5980563Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -33,7 +33,7 @@
                        "home":  "TSG Hoffenheim",
                        "away":  "FC Bayern München",
                        "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
-                       "status":  "5\u0027",
+                       "status":  "15\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
@@ -73,8 +73,8 @@
                        "home":  "Coventry City",
                        "away":  "Aston Villa",
                        "page":  "https://mybuffstreams.plus/premier-league/aston-villa-coventry-city/1491332",
-                       "status":  "5\u0027",
-                       "score":  "0-0",
+                       "status":  "14\u0027",
+                       "score":  "0-1",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
                                        "62528"
@@ -93,7 +93,7 @@
                        "home":  "Deportivo de A Coruña",
                        "away":  "Athletic Club",
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-de-la-coruna-athletic-club/1492956",
-                       "status":  "59\u0027",
+                       "status":  "69\u0027",
                        "score":  "1-0",
                        "startsAt":  "2026-12-13T18:15:00.0000000+03:00",
                        "streams":  [
