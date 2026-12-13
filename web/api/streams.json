@@ -1,7 +1,7 @@
 ﻿{
-    "generated":  "2026-12-13T17:57:19.1581347Z",
+    "generated":  "2026-12-13T18:07:15.3904746Z",
     "source":  "mybuffstreams.plus",
-    "count":  5,
+    "count":  6,
     "events":  [
                    {
                        "id":  "1490705",
@@ -33,7 +33,7 @@
                        "home":  "Parma",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
-                       "status":  "HT",
+                       "status":  "47\u0027",
                        "score":  "1-0",
                        "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
                        "streams":  [
@@ -53,7 +53,7 @@
                        "home":  "TSG Hoffenheim",
                        "away":  "FC Bayern München",
                        "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
-                       "status":  "66\u0027",
+                       "status":  "74\u0027",
                        "score":  "2-1",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
@@ -73,7 +73,7 @@
                        "home":  "Coventry City",
                        "away":  "Aston Villa",
                        "page":  "https://mybuffstreams.plus/premier-league/aston-villa-coventry-city/1491332",
-                       "status":  "63\u0027",
+                       "status":  "71\u0027",
                        "score":  "0-3",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
@@ -93,7 +93,7 @@
                        "home":  "Real Sociedad",
                        "away":  "Getafe",
                        "page":  "https://mybuffstreams.plus/laliga/getafe-real-sociedad/1492963",
-                       "status":  "21\u0027",
+                       "status":  "29\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-13T20:30:00.0000000+03:00",
                        "streams":  [
@@ -101,6 +101,26 @@
                                    ],
                        "playlist":  [
                                         "https://chatgpt.hereisman.net/playlist/62543/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1491333",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "manchester-united-crystal-palace",
+                       "title":  "Crystal Palace vs Manchester United",
+                       "home":  "Crystal Palace",
+                       "away":  "Manchester United",
+                       "page":  "https://mybuffstreams.plus/premier-league/manchester-united-crystal-palace/1491333",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T22:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62565"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62565/load-playlist-multi"
                                     ]
                    },
                    {
@@ -116,26 +136,6 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-13T23:30:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1490697",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "ssc-napoli-ac-milan",
-                       "title":  "SSC Napoli vs AC Milan",
-                       "home":  "SSC Napoli",
-                       "away":  "AC Milan",
-                       "page":  "https://mybuffstreams.plus/serie-a/ssc-napoli-ac-milan/1490697",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-13T22:45:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -164,18 +164,18 @@
                                     ]
                    },
                    {
-                       "id":  "1491333",
+                       "id":  "1490697",
                        "sport":  "football",
-                       "competition":  "premier-league",
-                       "competitionName":  "Premier League",
-                       "slug":  "manchester-united-crystal-palace",
-                       "title":  "Crystal Palace vs Manchester United",
-                       "home":  "Crystal Palace",
-                       "away":  "Manchester United",
-                       "page":  "https://mybuffstreams.plus/premier-league/manchester-united-crystal-palace/1491333",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "ssc-napoli-ac-milan",
+                       "title":  "SSC Napoli vs AC Milan",
+                       "home":  "SSC Napoli",
+                       "away":  "AC Milan",
+                       "page":  "https://mybuffstreams.plus/serie-a/ssc-napoli-ac-milan/1490697",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-13T22:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-13T22:45:00.0000000+03:00",
                        "streams":  [
 
                                    ],
