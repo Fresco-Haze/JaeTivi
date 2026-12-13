@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-13T17:37:18.3756969Z",
+    "generated":  "2026-12-13T17:47:13.0533849Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -33,8 +33,8 @@
                        "home":  "Parma",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
-                       "status":  "35\u0027",
-                       "score":  "0-0",
+                       "status":  "45\u0027",
+                       "score":  "1-0",
                        "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
                        "streams":  [
                                        "62532"
@@ -53,7 +53,7 @@
                        "home":  "TSG Hoffenheim",
                        "away":  "FC Bayern München",
                        "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
-                       "status":  "47\u0027",
+                       "status":  "56\u0027",
                        "score":  "1-1",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
@@ -73,8 +73,8 @@
                        "home":  "Coventry City",
                        "away":  "Aston Villa",
                        "page":  "https://mybuffstreams.plus/premier-league/aston-villa-coventry-city/1491332",
-                       "status":  "HT",
-                       "score":  "0-2",
+                       "status":  "53\u0027",
+                       "score":  "0-3",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
                                        "62528"
@@ -93,7 +93,7 @@
                        "home":  "Real Sociedad",
                        "away":  "Getafe",
                        "page":  "https://mybuffstreams.plus/laliga/getafe-real-sociedad/1492963",
-                       "status":  "1\u0027",
+                       "status":  "11\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-13T20:30:00.0000000+03:00",
                        "streams":  [
