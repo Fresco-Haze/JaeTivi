@@ -50,3 +50,5 @@ node_modules/
 
 node_modules/
 .wrangler/
+
+tools/harvest.log
