@@ -1,8 +1,48 @@
 ﻿{
-    "generated":  "2026-12-13T17:07:12.8430232Z",
+    "generated":  "2026-12-13T17:17:12.5058392Z",
     "source":  "mybuffstreams.plus",
-    "count":  5,
+    "count":  4,
     "events":  [
+                   {
+                       "id":  "1490706",
+                       "sport":  "football",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "fc-bayern-munchen-tsg-hoffenheim",
+                       "title":  "TSG Hoffenheim vs FC Bayern München",
+                       "home":  "TSG Hoffenheim",
+                       "away":  "FC Bayern München",
+                       "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
+                       "status":  "45\u0027",
+                       "score":  "1-1",
+                       "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
+                       "streams":  [
+                                       "62527"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1490696",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "fiorentina-parma",
+                       "title":  "Parma vs Fiorentina",
+                       "home":  "Parma",
+                       "away":  "Fiorentina",
+                       "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
+                       "status":  "15\u0027",
+                       "score":  "0-0",
+                       "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62532"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62532/load-playlist-multi"
+                                    ]
+                   },
                    {
                        "id":  "1492963",
                        "sport":  "football",
@@ -24,46 +64,6 @@
                                     ]
                    },
                    {
-                       "id":  "1490706",
-                       "sport":  "football",
-                       "competition":  "bundesliga",
-                       "competitionName":  "Bundesliga",
-                       "slug":  "fc-bayern-munchen-tsg-hoffenheim",
-                       "title":  "TSG Hoffenheim vs FC Bayern München",
-                       "home":  "TSG Hoffenheim",
-                       "away":  "FC Bayern München",
-                       "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
-                       "status":  "33\u0027",
-                       "score":  "1-1",
-                       "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
-                       "streams":  [
-                                       "62527"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1490696",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "fiorentina-parma",
-                       "title":  "Parma vs Fiorentina",
-                       "home":  "Parma",
-                       "away":  "Fiorentina",
-                       "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
-                       "status":  "3\u0027",
-                       "score":  "0-0",
-                       "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
-                       "streams":  [
-                                       "62532"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62532/load-playlist-multi"
-                                    ]
-                   },
-                   {
                        "id":  "1491332",
                        "sport":  "football",
                        "competition":  "premier-league",
@@ -73,34 +73,14 @@
                        "home":  "Coventry City",
                        "away":  "Aston Villa",
                        "page":  "https://mybuffstreams.plus/premier-league/aston-villa-coventry-city/1491332",
-                       "status":  "33\u0027",
-                       "score":  "0-3",
+                       "status":  "45\u0027",
+                       "score":  "0-2",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
                                        "62528"
                                    ],
                        "playlist":  [
                                         "https://chatgpt.hereisman.net/playlist/62528/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1492956",
-                       "sport":  "football",
-                       "competition":  "laliga",
-                       "competitionName":  "Laliga",
-                       "slug":  "deportivo-de-la-coruna-athletic-club",
-                       "title":  "Deportivo de A Coruña vs Athletic Club",
-                       "home":  "Deportivo de A Coruña",
-                       "away":  "Athletic Club",
-                       "page":  "https://mybuffstreams.plus/laliga/deportivo-de-la-coruna-athletic-club/1492956",
-                       "status":  "87\u0027",
-                       "score":  "1-1",
-                       "startsAt":  "2026-12-13T18:15:00.0000000+03:00",
-                       "streams":  [
-                                       "62524"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62524/load-playlist-multi"
                                     ]
                    },
                    {
@@ -176,6 +156,26 @@
                        "status":  null,
                        "score":  null,
                        "startsAt":  "2026-12-13T23:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1699273",
+                       "sport":  "football",
+                       "competition":  "int-friendly-games",
+                       "competitionName":  "INT Friendly Games",
+                       "slug":  "jamaica-usa",
+                       "title":  "USA vs Jamaica",
+                       "home":  "USA",
+                       "away":  "Jamaica",
+                       "page":  "https://mybuffstreams.plus/int-friendly-games/jamaica-usa/1699273",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T23:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
