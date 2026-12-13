@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-13T16:07:27.7653936Z",
+    "generated":  "2026-12-13T16:17:17.6244103Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -33,8 +33,8 @@
                        "home":  "1. FSV Mainz 05",
                        "away":  "SC Freiburg",
                        "page":  "https://mybuffstreams.plus/bundesliga/1-fsv-mainz-05-sc-freiburg/1490700",
-                       "status":  "75\u0027",
-                       "score":  "1-2",
+                       "status":  "83\u0027",
+                       "score":  "1-3",
                        "startsAt":  "2026-12-13T17:30:00.0000000+03:00",
                        "streams":  [
                                        "62516"
@@ -93,7 +93,7 @@
                        "home":  "Deportivo de A Coruña",
                        "away":  "Athletic Club",
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-de-la-coruna-athletic-club/1492956",
-                       "status":  "45\u0027+2\u0027",
+                       "status":  "HT",
                        "score":  "1-0",
                        "startsAt":  "2026-12-13T18:15:00.0000000+03:00",
                        "streams":  [
