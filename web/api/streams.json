@@ -1,61 +1,181 @@
 ﻿{
-    "generated":  "2026-12-12T21:22:10.1344289Z",
+    "generated":  "2026-12-13T15:44:11.2138909Z",
     "source":  "mybuffstreams.plus",
-    "count":  2,
+    "count":  8,
     "events":  [
                    {
-                       "id":  "1490691",
-                       "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "como-bologna",
-                       "title":  "Como vs Bologna",
-                       "home":  "Como",
-                       "away":  "Bologna",
-                       "page":  "https://mybuffstreams.plus/serie-a/como-bologna/1490691",
-                       "status":  "75\u0027",
-                       "score":  "1-1",
-                       "startsAt":  "2026-12-12T22:45:00.0000000+03:00",
-                       "streams":  [
-                                       "62438"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62438/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1492961",
+                       "id":  "1492956",
                        "sport":  "football",
                        "competition":  "laliga",
                        "competitionName":  "Laliga",
-                       "slug":  "real-racing-club-real-betis",
-                       "title":  "Real Betis vs Real Racing Club",
-                       "home":  "Real Betis",
-                       "away":  "Real Racing Club",
-                       "page":  "https://mybuffstreams.plus/laliga/real-racing-club-real-betis/1492961",
-                       "status":  "58\u0027",
-                       "score":  "0-1",
-                       "startsAt":  "2026-12-12T23:00:00.0000000+03:00",
+                       "slug":  "deportivo-de-la-coruna-athletic-club",
+                       "title":  "Deportivo de A Coruña vs Athletic Club",
+                       "home":  "Deportivo de A Coruña",
+                       "away":  "Athletic Club",
+                       "page":  "https://mybuffstreams.plus/laliga/deportivo-de-la-coruna-athletic-club/1492956",
+                       "status":  "21\u0027",
+                       "score":  "1-0",
+                       "startsAt":  "2026-12-13T18:15:00.0000000+03:00",
                        "streams":  [
-                                       "62439"
+                                       "62524"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62439/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62524/load-playlist-multi"
                                     ]
                    },
                    {
-                       "id":  "1698781",
+                       "id":  "1490692",
                        "sport":  "football",
-                       "competition":  "mls-playoffs",
-                       "competitionName":  "MLS Playoffs",
-                       "slug":  "charlotte-fc-new-england-revolution",
-                       "title":  "New England Revolution vs Charlotte FC",
-                       "home":  "New England Revolution",
-                       "away":  "Charlotte FC",
-                       "page":  "https://mybuffstreams.plus/mls-playoffs/charlotte-fc-new-england-revolution/1698781",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "inter-torino",
+                       "title":  "Inter vs Torino",
+                       "home":  "Inter",
+                       "away":  "Torino",
+                       "page":  "https://mybuffstreams.plus/serie-a/inter-torino/1490692",
+                       "status":  "82\u0027",
+                       "score":  "2-3",
+                       "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62514"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62514/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1490700",
+                       "sport":  "football",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "1-fsv-mainz-05-sc-freiburg",
+                       "title":  "1. FSV Mainz 05 vs SC Freiburg",
+                       "home":  "1. FSV Mainz 05",
+                       "away":  "SC Freiburg",
+                       "page":  "https://mybuffstreams.plus/bundesliga/1-fsv-mainz-05-sc-freiburg/1490700",
+                       "status":  "51\u0027",
+                       "score":  "1-2",
+                       "startsAt":  "2026-12-13T17:30:00.0000000+03:00",
+                       "streams":  [
+                                       "62516"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62516/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1490706",
+                       "sport":  "football",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "fc-bayern-munchen-tsg-hoffenheim",
+                       "title":  "TSG Hoffenheim vs FC Bayern München",
+                       "home":  "TSG Hoffenheim",
+                       "away":  "FC Bayern München",
+                       "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-13T02:30:00.0000000+03:00",
+                       "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
+                       "streams":  [
+                                       "62527"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1491331",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "everton-brighton-and-hove-albion",
+                       "title":  "Brighton \u0026 Hove Albion vs Everton",
+                       "home":  "Brighton \u0026 Hove Albion",
+                       "away":  "Everton",
+                       "page":  "https://mybuffstreams.plus/premier-league/everton-brighton-and-hove-albion/1491331",
+                       "status":  "81\u0027",
+                       "score":  "2-1",
+                       "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62513"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62513/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1491330",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "bournemouth-arsenal",
+                       "title":  "Arsenal vs Bournemouth",
+                       "home":  "Arsenal",
+                       "away":  "Bournemouth",
+                       "page":  "https://mybuffstreams.plus/premier-league/bournemouth-arsenal/1491330",
+                       "status":  "83\u0027",
+                       "score":  "4-1",
+                       "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62515"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62515/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1491332",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "aston-villa-coventry-city",
+                       "title":  "Coventry City vs Aston Villa",
+                       "home":  "Coventry City",
+                       "away":  "Aston Villa",
+                       "page":  "https://mybuffstreams.plus/premier-league/aston-villa-coventry-city/1491332",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
+                       "streams":  [
+                                       "62528"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62528/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1491339",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "sunderland-nottingham-forest",
+                       "title":  "Sunderland vs Nottingham Forest",
+                       "home":  "Sunderland",
+                       "away":  "Nottingham Forest",
+                       "page":  "https://mybuffstreams.plus/premier-league/sunderland-nottingham-forest/1491339",
+                       "status":  "81\u0027",
+                       "score":  "2-2",
+                       "startsAt":  "2026-12-13T17:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62512"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62512/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1490697",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "ssc-napoli-ac-milan",
+                       "title":  "SSC Napoli vs AC Milan",
+                       "home":  "SSC Napoli",
+                       "away":  "AC Milan",
+                       "page":  "https://mybuffstreams.plus/serie-a/ssc-napoli-ac-milan/1490697",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T22:45:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -64,18 +184,98 @@
                                     ]
                    },
                    {
-                       "id":  "1698782",
+                       "id":  "1490705",
                        "sport":  "football",
-                       "competition":  "mls-playoffs",
-                       "competitionName":  "MLS Playoffs",
-                       "slug":  "stlouis-city-vancouver-whitecaps",
-                       "title":  "Vancouver Whitecaps vs St.Louis City",
-                       "home":  "Vancouver Whitecaps",
-                       "away":  "St.Louis City",
-                       "page":  "https://mybuffstreams.plus/mls-playoffs/stlouis-city-vancouver-whitecaps/1698782",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "bayer-04-leverkusen-sv-werder-bremen",
+                       "title":  "SV Werder Bremen vs Bayer 04 Leverkusen",
+                       "home":  "SV Werder Bremen",
+                       "away":  "Bayer 04 Leverkusen",
+                       "page":  "https://mybuffstreams.plus/bundesliga/bayer-04-leverkusen-sv-werder-bremen/1490705",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-13T05:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-13T21:30:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492963",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "getafe-real-sociedad",
+                       "title":  "Real Sociedad vs Getafe",
+                       "home":  "Real Sociedad",
+                       "away":  "Getafe",
+                       "page":  "https://mybuffstreams.plus/laliga/getafe-real-sociedad/1492963",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T20:30:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1491333",
+                       "sport":  "football",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "manchester-united-crystal-palace",
+                       "title":  "Crystal Palace vs Manchester United",
+                       "home":  "Crystal Palace",
+                       "away":  "Manchester United",
+                       "page":  "https://mybuffstreams.plus/premier-league/manchester-united-crystal-palace/1491333",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T22:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1490696",
+                       "sport":  "football",
+                       "competition":  "serie-a",
+                       "competitionName":  "Serie A",
+                       "slug":  "fiorentina-parma",
+                       "title":  "Parma vs Fiorentina",
+                       "home":  "Parma",
+                       "away":  "Fiorentina",
+                       "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
+                       "streams":  [
+
+                                   ],
+                       "playlist":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "1492962",
+                       "sport":  "football",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "real-madrid-osasuna",
+                       "title":  "Real Madrid vs Osasuna",
+                       "home":  "Real Madrid",
+                       "away":  "Osasuna",
+                       "page":  "https://mybuffstreams.plus/laliga/real-madrid-osasuna/1492962",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T23:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],

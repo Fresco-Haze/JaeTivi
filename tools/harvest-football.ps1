@@ -187,6 +187,11 @@ foreach ($e in $all) {
     }
 }
 
+$cutoff = (Get-Date).AddHours(-3)
+$all = @($all | Where-Object {
+    $_.streams.Count -gt 0 -or -not $_.startsAt -or ([datetime]$_.startsAt) -gt $cutoff
+})
+
 $live = @($all | Where-Object { $_.streams.Count -gt 0 })
 
 $payload = [pscustomobject]@{
@@ -207,6 +212,7 @@ else {
 }
 
 if ($live.Count -eq 0) { Write-Host "no streams yet (pre-kickoff?)" -ForegroundColor Yellow; exit 0 } else { exit 0 }
+
 
 
 
