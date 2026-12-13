@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-13T16:57:18.3153430Z",
+    "generated":  "2026-12-13T17:07:12.8430232Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -33,8 +33,8 @@
                        "home":  "TSG Hoffenheim",
                        "away":  "FC Bayern München",
                        "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
-                       "status":  "25\u0027",
-                       "score":  "1-0",
+                       "status":  "33\u0027",
+                       "score":  "1-1",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
                                        "62527"
@@ -53,8 +53,8 @@
                        "home":  "Parma",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
-                       "status":  null,
-                       "score":  null,
+                       "status":  "3\u0027",
+                       "score":  "0-0",
                        "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
                        "streams":  [
                                        "62532"
@@ -73,8 +73,8 @@
                        "home":  "Coventry City",
                        "away":  "Aston Villa",
                        "page":  "https://mybuffstreams.plus/premier-league/aston-villa-coventry-city/1491332",
-                       "status":  "25\u0027",
-                       "score":  "0-2",
+                       "status":  "33\u0027",
+                       "score":  "0-3",
                        "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
                                        "62528"
@@ -93,8 +93,8 @@
                        "home":  "Deportivo de A Coruña",
                        "away":  "Athletic Club",
                        "page":  "https://mybuffstreams.plus/laliga/deportivo-de-la-coruna-athletic-club/1492956",
-                       "status":  "80\u0027",
-                       "score":  "1-0",
+                       "status":  "87\u0027",
+                       "score":  "1-1",
                        "startsAt":  "2026-12-13T18:15:00.0000000+03:00",
                        "streams":  [
                                        "62524"
