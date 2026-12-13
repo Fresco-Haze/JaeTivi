@@ -1,26 +1,26 @@
 ﻿{
-    "generated":  "2026-12-13T17:27:13.6140528Z",
+    "generated":  "2026-12-13T17:37:18.3756969Z",
     "source":  "mybuffstreams.plus",
-    "count":  4,
+    "count":  5,
     "events":  [
                    {
-                       "id":  "1490706",
+                       "id":  "1490705",
                        "sport":  "football",
                        "competition":  "bundesliga",
                        "competitionName":  "Bundesliga",
-                       "slug":  "fc-bayern-munchen-tsg-hoffenheim",
-                       "title":  "TSG Hoffenheim vs FC Bayern München",
-                       "home":  "TSG Hoffenheim",
-                       "away":  "FC Bayern München",
-                       "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
-                       "status":  "HT",
-                       "score":  "1-1",
-                       "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
+                       "slug":  "bayer-04-leverkusen-sv-werder-bremen",
+                       "title":  "SV Werder Bremen vs Bayer 04 Leverkusen",
+                       "home":  "SV Werder Bremen",
+                       "away":  "Bayer 04 Leverkusen",
+                       "page":  "https://mybuffstreams.plus/bundesliga/bayer-04-leverkusen-sv-werder-bremen/1490705",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-13T21:30:00.0000000+03:00",
                        "streams":  [
-                                       "62527"
+                                       "62560"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62560/load-playlist-multi"
                                     ]
                    },
                    {
@@ -33,7 +33,7 @@
                        "home":  "Parma",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/serie-a/fiorentina-parma/1490696",
-                       "status":  "23\u0027",
+                       "status":  "35\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-13T20:00:00.0000000+03:00",
                        "streams":  [
@@ -44,23 +44,23 @@
                                     ]
                    },
                    {
-                       "id":  "1492963",
+                       "id":  "1490706",
                        "sport":  "football",
-                       "competition":  "laliga",
-                       "competitionName":  "Laliga",
-                       "slug":  "getafe-real-sociedad",
-                       "title":  "Real Sociedad vs Getafe",
-                       "home":  "Real Sociedad",
-                       "away":  "Getafe",
-                       "page":  "https://mybuffstreams.plus/laliga/getafe-real-sociedad/1492963",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-13T20:30:00.0000000+03:00",
+                       "competition":  "bundesliga",
+                       "competitionName":  "Bundesliga",
+                       "slug":  "fc-bayern-munchen-tsg-hoffenheim",
+                       "title":  "TSG Hoffenheim vs FC Bayern München",
+                       "home":  "TSG Hoffenheim",
+                       "away":  "FC Bayern München",
+                       "page":  "https://mybuffstreams.plus/bundesliga/fc-bayern-munchen-tsg-hoffenheim/1490706",
+                       "status":  "47\u0027",
+                       "score":  "1-1",
+                       "startsAt":  "2026-12-13T19:30:00.0000000+03:00",
                        "streams":  [
-                                       "62543"
+                                       "62527"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62543/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62527/load-playlist-multi"
                                     ]
                    },
                    {
@@ -84,18 +84,38 @@
                                     ]
                    },
                    {
-                       "id":  "1490705",
+                       "id":  "1492963",
                        "sport":  "football",
-                       "competition":  "bundesliga",
-                       "competitionName":  "Bundesliga",
-                       "slug":  "bayer-04-leverkusen-sv-werder-bremen",
-                       "title":  "SV Werder Bremen vs Bayer 04 Leverkusen",
-                       "home":  "SV Werder Bremen",
-                       "away":  "Bayer 04 Leverkusen",
-                       "page":  "https://mybuffstreams.plus/bundesliga/bayer-04-leverkusen-sv-werder-bremen/1490705",
+                       "competition":  "laliga",
+                       "competitionName":  "Laliga",
+                       "slug":  "getafe-real-sociedad",
+                       "title":  "Real Sociedad vs Getafe",
+                       "home":  "Real Sociedad",
+                       "away":  "Getafe",
+                       "page":  "https://mybuffstreams.plus/laliga/getafe-real-sociedad/1492963",
+                       "status":  "1\u0027",
+                       "score":  "0-0",
+                       "startsAt":  "2026-12-13T20:30:00.0000000+03:00",
+                       "streams":  [
+                                       "62543"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62543/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1699273",
+                       "sport":  "football",
+                       "competition":  "int-friendly-games",
+                       "competitionName":  "INT Friendly Games",
+                       "slug":  "jamaica-usa",
+                       "title":  "USA vs Jamaica",
+                       "home":  "USA",
+                       "away":  "Jamaica",
+                       "page":  "https://mybuffstreams.plus/int-friendly-games/jamaica-usa/1699273",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-13T21:30:00.0000000+03:00",
+                       "startsAt":  "2026-12-13T23:30:00.0000000+03:00",
                        "streams":  [
 
                                    ],
@@ -124,26 +144,6 @@
                                     ]
                    },
                    {
-                       "id":  "1491333",
-                       "sport":  "football",
-                       "competition":  "premier-league",
-                       "competitionName":  "Premier League",
-                       "slug":  "manchester-united-crystal-palace",
-                       "title":  "Crystal Palace vs Manchester United",
-                       "home":  "Crystal Palace",
-                       "away":  "Manchester United",
-                       "page":  "https://mybuffstreams.plus/premier-league/manchester-united-crystal-palace/1491333",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-13T22:00:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
                        "id":  "1492962",
                        "sport":  "football",
                        "competition":  "laliga",
@@ -164,18 +164,18 @@
                                     ]
                    },
                    {
-                       "id":  "1699273",
+                       "id":  "1491333",
                        "sport":  "football",
-                       "competition":  "int-friendly-games",
-                       "competitionName":  "INT Friendly Games",
-                       "slug":  "jamaica-usa",
-                       "title":  "USA vs Jamaica",
-                       "home":  "USA",
-                       "away":  "Jamaica",
-                       "page":  "https://mybuffstreams.plus/int-friendly-games/jamaica-usa/1699273",
+                       "competition":  "premier-league",
+                       "competitionName":  "Premier League",
+                       "slug":  "manchester-united-crystal-palace",
+                       "title":  "Crystal Palace vs Manchester United",
+                       "home":  "Crystal Palace",
+                       "away":  "Manchester United",
+                       "page":  "https://mybuffstreams.plus/premier-league/manchester-united-crystal-palace/1491333",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-13T23:30:00.0000000+03:00",
+                       "startsAt":  "2026-12-13T22:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
