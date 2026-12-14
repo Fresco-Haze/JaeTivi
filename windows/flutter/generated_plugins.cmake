@@ -5,11 +5,12 @@
 list(APPEND FLUTTER_PLUGIN_LIST
   connectivity_plus
   media_kit_libs_windows_video
-  media_kit_video
-  share_plus
   sqlite3_flutter_libs
   url_launcher_windows
+  share_plus
   volume_controller
+  media_kit_video
+  webview_windows
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST

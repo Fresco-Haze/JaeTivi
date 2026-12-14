@@ -11,6 +11,7 @@ import 'shows_providers.dart';
 import 'dart:io';
 
 import 'webview_screen.dart';
+import 'show_detail_extras.dart';
 
 /// Detail screen for a show or movie — backdrop, info, seasons, episodes, play
 class ShowDetailScreen extends ConsumerStatefulWidget {
@@ -195,7 +196,7 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
       slivers: [
         // Backdrop + back button
         SliverAppBar(
-          expandedHeight: 240,
+          expandedHeight: 460,
           pinned: true,
           backgroundColor: bgColor,
           leading: IconButton(
@@ -220,8 +221,8 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
                     gradient: LinearGradient(
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
-                      colors: [Colors.transparent, Color(0xDD0A0A1A)],
-                      stops: [0.4, 1.0],
+                      colors: [Color(0x330A0A1A), Color(0xF20A0A1A)],
+                      stops: [0.3, 1.0],
                     ),
                   ),
                 ),
@@ -242,7 +243,7 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
                   show.title,
                   style: const TextStyle(
                     color: Colors.white,
-                    fontSize: 28,
+                    fontSize: 40,
                     fontWeight: FontWeight.bold,
                   ),
                 ),
@@ -290,7 +291,17 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
                 const SizedBox(height: 20),
 
                 // Play button (for movies) or Season selector (for shows)
-                if (show.type == ShowType.movie) _buildPlayMovieButton(show),
+                Wrap(
+                  spacing: 12,
+                  runSpacing: 12,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: [
+                    if (show.type == ShowType.movie)
+                      SizedBox(width: 200, child: _buildPlayMovieButton(show)),
+                    DetailTrailerButton(show: show),
+                    DetailFavoriteButton(show: show),
+                  ],
+                ),
 
                 if (loading)
                   const Padding(
@@ -338,6 +349,14 @@ class _ShowDetailScreenState extends ConsumerState<ShowDetailScreen> {
           // Episodes list
           _buildEpisodesList(show, effectiveSeason),
         ],
+
+        // Cast, collection and recommendations
+        SliverToBoxAdapter(
+          child: DetailExtras(
+            show: show,
+            onOpen: (s) => context.push('/shows/${s.traktId}', extra: s),
+          ),
+        ),
       ],
     );
   }

@@ -462,6 +462,18 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
               ),
             ],
           ),
+          _SettingsSection(
+            title: 'Maintenance',
+            children: [
+              ListTile(
+                leading: const Icon(Icons.cleaning_services_rounded),
+                title: const Text('Remove dead channels'),
+                subtitle: const Text('Test every channel and hide the ones that are dead'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => context.push('/cleanup'),
+              ),
+            ],
+          ),
           _ShowsApiKeysSection(),
         ],
         ),

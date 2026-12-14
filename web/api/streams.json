@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-14T14:50:19.6243261Z",
+    "generated":  "2026-12-14T15:29:01.1922276Z",
     "source":  "mybuffstreams.plus",
     "count":  0,
     "events":  [
@@ -10,6 +10,8 @@
                        "competitionName":  "Serie A",
                        "slug":  "monza-juventus",
                        "title":  "Juventus vs Monza",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_2687.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2729.png",
                        "home":  "Juventus",
                        "away":  "Monza",
                        "page":  "https://mybuffstreams.plus/serie-a/monza-juventus/1490693",
@@ -30,6 +32,8 @@
                        "competitionName":  "Serie A",
                        "slug":  "genoa-atalanta",
                        "title":  "Atalanta vs Genoa",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_2686.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2713.png",
                        "home":  "Atalanta",
                        "away":  "Genoa",
                        "page":  "https://mybuffstreams.plus/serie-a/genoa-atalanta/1490689",
@@ -50,6 +54,8 @@
                        "competitionName":  "Laliga",
                        "slug":  "celta-vigo-espanyol",
                        "title":  "Espanyol vs Celta Vigo",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_2814.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2821.png",
                        "home":  "Espanyol",
                        "away":  "Celta Vigo",
                        "page":  "https://mybuffstreams.plus/laliga/celta-vigo-espanyol/1492958",

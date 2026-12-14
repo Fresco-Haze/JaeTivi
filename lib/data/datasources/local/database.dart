@@ -70,10 +70,10 @@ class AppDatabase extends _$AppDatabase {
   // --- Channel queries ---
 
   Future<List<Channel>> getChannelsForProvider(String providerId) =>
-      (select(channels)..where((t) => t.providerId.equals(providerId))).get();
+      (select(channels)..where((t) => t.providerId.equals(providerId) & t.hidden.equals(false))).get();
 
   Future<List<Channel>> getChannelsByIds(Set<String> ids) =>
-      (select(channels)..where((t) => t.id.isIn(ids))).get();
+      (select(channels)..where((t) => t.id.isIn(ids) & t.hidden.equals(false))).get();
 
   /// Get distinct group names per provider without loading channel objects.
   Future<Map<String, List<String>>> getProviderGroups() async {
@@ -94,10 +94,10 @@ class AppDatabase extends _$AppDatabase {
   /// Get channels for a specific provider and group.
   Future<List<Channel>> getChannelsForProviderGroup(String providerId, String groupTitle) =>
       (select(channels)..where((t) =>
-          t.providerId.equals(providerId) & t.groupTitle.equals(groupTitle))).get();
+          t.providerId.equals(providerId) & t.groupTitle.equals(groupTitle) & t.hidden.equals(false))).get();
 
   Future<List<Channel>> getFavoriteChannels() =>
-      (select(channels)..where((t) => t.favorite.equals(true))).get();
+      (select(channels)..where((t) => t.favorite.equals(true) & t.hidden.equals(false))).get();
 
   Future<void> upsertChannels(List<ChannelsCompanion> entries) async {
     await batch((b) {
@@ -211,7 +211,36 @@ class AppDatabase extends _$AppDatabase {
     await (delete(epgSources)..where((t) => t.id.equals(id))).go();
   }
 
-  Future<List<Channel>> getAllChannels() => select(channels).get();
+  Future<List<Channel>> getAllChannels() =>
+      (select(channels)..where((t) => t.hidden.equals(false))).get();
+
+  /// Live channels that are not hidden (used by the dead-channel check).
+  Future<List<Channel>> getCheckableChannels() => (select(channels)
+        ..where((t) => t.hidden.equals(false) & t.streamType.equals('live')))
+      .get();
+
+  Future<void> setChannelsHidden(Iterable<String> ids, bool hidden) async {
+    final list = ids.toList();
+    for (var i = 0; i < list.length; i += 500) {
+      final end = i + 500 > list.length ? list.length : i + 500;
+      final chunk = list.sublist(i, end);
+      await (update(channels)..where((t) => t.id.isIn(chunk)))
+          .write(ChannelsCompanion(hidden: Value(hidden)));
+    }
+  }
+
+  Future<int> countHiddenChannels() async {
+    final count = channels.id.count();
+    final row = await (selectOnly(channels)
+          ..addColumns([count])
+          ..where(channels.hidden.equals(true)))
+        .getSingle();
+    return row.read(count) ?? 0;
+  }
+
+  Future<void> unhideAllChannels() =>
+      (update(channels)..where((t) => t.hidden.equals(true)))
+          .write(const ChannelsCompanion(hidden: Value(false)));
 
   /// Delete old programmes to keep DB size manageable.
   Future<void> pruneOldProgrammes({Duration maxAge = const Duration(days: 7)}) {
@@ -268,7 +297,7 @@ class AppDatabase extends _$AppDatabase {
       innerJoin(favoriteListChannels,
           favoriteListChannels.channelId.equalsExp(channels.id)),
     ])
-      ..where(favoriteListChannels.listId.equals(listId))
+      ..where(favoriteListChannels.listId.equals(listId) & channels.hidden.equals(false))
       ..orderBy([OrderingTerm.asc(favoriteListChannels.sortOrder)]);
     final rows = await query.get();
     return rows.map((row) => row.readTable(channels)).toList();

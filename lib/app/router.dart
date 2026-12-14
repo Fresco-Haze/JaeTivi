@@ -7,6 +7,7 @@ import '../features/player/player_screen.dart';
 import '../features/providers/providers_screen.dart';
 import '../features/epg_mapping/epg_mapping_screen.dart';
 import '../features/settings/settings_screen.dart';
+import '../features/settings/channel_cleanup_screen.dart';
 import '../features/settings/debrid_services_screen.dart';
 import '../features/shows/shows_screen.dart';
 import '../features/shows/shows_home_screen.dart';
@@ -71,6 +72,10 @@ GoRouter createRouter() {
     GoRoute(
       path: '/shows',
       builder: (context, state) => const ShowsHomeScreen(),
+    ),
+    GoRoute(
+      path: '/cleanup',
+      builder: (context, state) => const ChannelCleanupScreen(),
     ),
     GoRoute(
       path: '/shows/browse',

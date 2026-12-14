@@ -3,53 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Live Football</title>
+<title>JaeTivi</title>
 <style>
-  :root{--bg:#0d0f13;--panel:#161a22;--line:#242b38;--fg:#e8eaef;--dim:#8b94a6;--acc:#ff8c42}
+  :root{--bg:#0a0c10;--panel:#12161d;--line:#1e2530;--fg:#e9ecf1;--dim:#7c8698;--acc:#e10601;--blue:#152a52;--red:#8f1020}
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
-  .wrap{max-width:1100px;margin:0 auto;padding:16px}
-  h1{font-size:22px;margin:0 0 4px}
-  p.sub{color:var(--dim);font-size:13px;margin:0 0 20px}
-  .grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-  a.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;color:var(--fg);text-decoration:none}
-  a.card:hover{border-color:var(--acc)}
-  .card b{display:block;margin-bottom:4px}
-  .card span{color:var(--dim);font-size:12px}
-  .nav{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 18px;font-size:13px}.nav a{color:var(--dim);text-decoration:none}.nav a:hover{color:var(--acc)}
-  footer{color:var(--dim);font-size:12px;border-top:1px solid var(--line);margin-top:24px;padding-top:14px}
+  body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,sans-serif}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+  header{position:sticky;top:0;z-index:20;background:rgba(10,12,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+  .logo{font-size:19px;font-weight:800;letter-spacing:-.02em}
+  .logo span{color:var(--acc)}
+  .nav a.l{color:var(--dim);font-size:14px}
+  .nav a.l:hover{color:var(--fg)}
+  .sp{flex:1}
+  form.srch{display:flex;gap:0;min-width:220px}
+  form.srch input{background:#0e131a;border:1px solid var(--line);border-right:0;border-radius:8px 0 0 8px;color:var(--fg);padding:8px 11px;font:inherit;font-size:13px;flex:1;min-width:0}
+  form.srch button{background:var(--acc);border:0;color:#fff;padding:8px 14px;border-radius:0 8px 8px 0;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+  .btn{background:#1b222d;border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
+  .hero{position:relative;margin:18px 0 8px;border-radius:14px;overflow:hidden;min-height:250px;background:linear-gradient(120deg,#5d0a16 0 45%,#0d1c38 55% 100%);display:flex;align-items:flex-end;padding:22px}
+  .hero img.c{position:absolute;height:120px;opacity:.9;top:22px}
+  .hero img.c.h{left:24px}.hero img.c.a{right:24px}
+  .hero .hx{position:relative;z-index:2;max-width:640px}
+  .hero .kick{display:inline-block;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:4px 11px;font-size:12px;font-weight:600;margin-bottom:8px}
+  .hero h1{margin:0 0 6px;font-size:26px;letter-spacing:-.02em}
+  .hero p{margin:0 0 12px;color:#c8d0dc;font-size:13px}
+  .hero .go{display:inline-block;background:var(--acc);color:#fff;padding:10px 18px;border-radius:8px;font-weight:700;font-size:14px}
+  .cols{display:grid;grid-template-columns:1fr 320px;gap:26px;align-items:start;margin-top:22px}
+  .sec{display:flex;align-items:center;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+  .sec h2{margin:0;font-size:21px;letter-spacing:-.02em}
+  .pill{background:var(--acc);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.04em}
+  .tabs{display:flex;gap:6px}
+  .tabs button{background:#151b24;border:1px solid var(--line);color:var(--dim);border-radius:99px;padding:5px 13px;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+  .tabs button.on{background:#242c39;color:var(--fg);border-color:#39445a}
+  .all{margin-left:auto;color:var(--dim);font-size:13px}
+  .all:hover{color:var(--fg)}
+  .fxs{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px}
+  .fx{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(118deg,var(--red) 0 49%,var(--blue) 51% 100%)}
+  .fx:hover{outline:2px solid rgba(255,255,255,.22);outline-offset:-2px}
+  .fx .cd{position:absolute;top:8px;left:8px;background:rgba(6,9,14,.78);border-radius:6px;padding:3px 8px;font-size:11px;font-weight:700;color:#ffb3ac}
+  .fx .cd.fin{color:#9fb3d1}
+  .fx img.c{position:absolute;top:50%;transform:translateY(-50%);height:46px;width:46px;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+  .fx img.c.h{left:16px}.fx img.c.a{right:16px}
+  .fx .vs{position:absolute;inset:0;display:grid;place-content:center;font-size:19px;font-weight:900;letter-spacing:.06em;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+  .fx .nm{position:absolute;left:0;right:0;bottom:0;padding:7px 10px;background:linear-gradient(transparent,rgba(4,6,10,.92));font-size:12px;font-weight:600;line-height:1.3}
+  .fx .sc{position:absolute;top:8px;right:8px;background:rgba(6,9,14,.78);border-radius:6px;padding:3px 8px;font-size:12px;font-weight:800}
+  .empty{color:var(--dim);padding:26px 0;font-size:14px}
+  aside h3{font-size:15px;margin:0 0 12px;color:var(--dim);text-transform:uppercase;letter-spacing:.07em}
+  .rank{display:flex;gap:11px;margin-bottom:14px;align-items:flex-start}
+  .rank .n{font-size:22px;font-weight:900;color:#39445a;line-height:1;min-width:20px}
+  .rank img{width:46px;height:66px;object-fit:cover;border-radius:6px;flex:none}
+  .rank .t{font-size:13px;font-weight:600;line-height:1.3}
+  .rank .m{font-size:11px;color:var(--dim);margin-top:3px}
+  .strip{display:grid;grid-auto-flow:column;grid-auto-columns:132px;gap:12px;overflow-x:auto;padding-bottom:6px;margin-top:6px}
+  .strip a{display:block}
+  .strip img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px;display:block}
+  .strip b{display:block;font-size:12px;margin-top:6px;font-weight:600;line-height:1.3}
+  footer{border-top:1px solid var(--line);margin-top:34px;padding:18px 0;color:var(--dim);font-size:12px}
   footer a{color:var(--dim)}
+  @media(max-width:860px){.cols{grid-template-columns:1fr}aside{order:3}.hero h1{font-size:21px}.hero img.c{height:84px}}
 </style>
 </head>
 <body>
+<header><div class="wrap"><nav class="nav">
+  <a class="logo" href="/">Jae<span>Tivi</span></a>
+  <a class="l" href="/live">Live</a>
+  <a class="l" href="/movie">Movies</a>
+  <a class="l" href="/about">About</a>
+  <a class="l" href="/dmca">DMCA</a>
+  <span class="sp"></span>
+  <form class="srch" id="srch"><input id="q" placeholder="Search movies" aria-label="Search movies"><button>Search</button></form>
+</nav></div></header>
+
 <div class="wrap">
-  <h1>Live Football</h1>
-  <nav class="nav"><a href="/live">Live now</a><a href="/movie">Movies</a><a href="/about">About</a><a href="/dmca">DMCA</a></nav>
-  <p class="sub" id="sub">Loading fixtures…</p>
-  <div class="grid" id="grid"></div>
-  <footer><a href="/dmca.html">DMCA</a> · <a href="/about.html">About</a></footer>
+  <div class="hero" id="hero" hidden></div>
+  <div class="cols">
+    <main>
+      <div class="sec">
+        <h2>Live Football</h2>
+        <span class="pill" id="pill">Live &amp; Upcoming</span>
+        <div class="tabs">
+          <button data-t="now" class="on">Live &amp; Upcoming</button>
+          <button data-t="fin">Finished</button>
+        </div>
+        <a class="all" href="/live">View All Matches &rarr;</a>
+      </div>
+      <div class="fxs" id="fxs"><div class="empty">Loading matches...</div></div>
+
+      <div class="sec" style="margin-top:30px"><h2>Trending Movies</h2><a class="all" href="/movie">View All &rarr;</a></div>
+      <div class="strip" id="strip"></div>
+    </main>
+    <aside>
+      <h3>Top This Week</h3>
+      <div id="rank"></div>
+    </aside>
+  </div>
+  <footer><a href="/dmca">DMCA</a> &middot; <a href="/about">About</a> &middot; Streams embedded from third parties.</footer>
 </div>
+
 <script>
-(async function () {
-  const grid = document.getElementById("grid"), sub = document.getElementById("sub");
+const TMDB = "841edd3151327fe34a6a04a5d994d294";
+const IMG = "https://image.tmdb.org/t/p/w342";
+const fxs = document.getElementById("fxs"), hero = document.getElementById("hero");
+let pool = [], tab = "now";
+
+const clean = s => String(s == null ? "" : s).replace(/&#0?39;/g, "'").replace(/&amp;/g, "&").trim();
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function left(iso) {
+  const d = new Date(iso) - new Date();
+  if (!(d > 0)) return null;
+  const h = Math.floor(d / 36e5), m = Math.floor((d % 36e5) / 6e4), s = Math.floor((d % 6e4) / 1000);
+  return (h ? h + ":" : "") + String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
+function card(e, finished) {
+  const t = left(e.startsAt);
+  const badge = finished ? '<span class="cd fin">Finished</span>' : (t ? '<span class="cd" data-ko="' + esc(e.startsAt) + '">Upcoming: ' + t + "</span>" : '<span class="cd">Starting</span>');
+  const hb = e.homeBadge ? '<img class="c h" src="' + esc(e.homeBadge) + '" alt="" loading="lazy">' : "";
+  const ab = e.awayBadge ? '<img class="c a" src="' + esc(e.awayBadge) + '" alt="" loading="lazy">' : "";
+  const sc = finished && e.score ? '<span class="sc">' + esc(e.score) + "</span>" : "";
+  return '<a class="fx" href="/match?id=' + encodeURIComponent(e.id) + '">' + badge + sc + hb + ab +
+    '<span class="vs">VS</span><span class="nm">' + esc(clean(e.home)) + " vs " + esc(clean(e.away)) + "</span></a>";
+}
+
+function render() {
+  const fin = tab === "fin";
+  const list = pool.filter(e => fin ? (!left(e.startsAt) || !(e.streams || []).length && e.status) : (left(e.startsAt) || (e.streams || []).length));
+  fxs.innerHTML = list.length ? list.map(e => card(e, fin)).join("") : '<div class="empty">' + (fin ? "No finished matches." : "No live football right now.") + "</div>";
+  if (!fin && list[0]) {
+    const f = list[0], t = left(f.startsAt);
+    hero.hidden = false;
+    hero.innerHTML =
+      (f.homeBadge ? '<img class="c h" src="' + esc(f.homeBadge) + '" alt="">' : "") +
+      (f.awayBadge ? '<img class="c a" src="' + esc(f.awayBadge) + '" alt="">' : "") +
+      '<div class="hx"><span class="kick">' + (t ? "Kickoff in " + t : "Starting now") + "</span>" +
+      "<h1>" + esc(clean(f.home)) + " vs " + esc(clean(f.away)) + "</h1>" +
+      "<p>" + esc(clean(f.competitionName)) + "</p>" +
+      '<a class="go" href="/match?id=' + encodeURIComponent(f.id) + '">Watch</a></div>';
+  }
+}
+
+setInterval(() => {
+  document.querySelectorAll("[data-ko]").forEach(n => {
+    const t = left(n.dataset.ko);
+    n.textContent = t ? "Upcoming: " + t : "Starting";
+  });
+}, 1000);
+
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  tab = b.dataset.t;
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
+  document.getElementById("pill").textContent = tab === "fin" ? "Finished" : "Live & Upcoming";
+  render();
+});
+
+document.getElementById("srch").onsubmit = e => {
+  e.preventDefault();
+  const q = document.getElementById("q").value.trim();
+  if (q) location.href = "/movie?q=" + encodeURIComponent(q);
+};
+
+async function load() {
   try {
-    const data = await fetch("/api/streams.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json());
-    const all = data.events || [];
-    if (!all.length) { sub.textContent = "No matches today."; return; }
-    sub.textContent = all.length + " matches";
-    all.forEach(m => {
-      const a = document.createElement("a");
-      a.className = "card"; a.href = "/match?id=" + encodeURIComponent(m.id);
-      const b = document.createElement("b"); b.textContent = m.home + " vs " + m.away;
-      const s = document.createElement("span");
-      s.textContent = (m.startsAt ? new Date(m.startsAt).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}) : (m.status || "Live")) + " · " + (m.competitionName || m.comp || "");
-      a.append(b, s); grid.append(a);
-    });
-  } catch { sub.textContent = "Could not load fixtures."; }
-  setInterval(() => location.reload(), 120000);
-})();
+    const d = await fetch("/api/streams.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json());
+    pool = d.events || [];
+  } catch { pool = []; }
+  render();
+}
+
+async function movies() {
+  try {
+    const d = await fetch("https://api.themoviedb.org/3/trending/movie/week?api_key=" + TMDB).then(r => r.json());
+    const list = (d.results || []).filter(m => m.poster_path).slice(0, 12);
+    document.getElementById("strip").innerHTML = list.map(m =>
+      '<a href="/movie?id=' + m.id + '"><img src="' + IMG + m.poster_path + '" alt="" loading="lazy"><b>' + esc(m.title) + "</b></a>"
+    ).join("");
+    document.getElementById("rank").innerHTML = list.slice(0, 5).map((m, i) =>
+      '<div class="rank"><span class="n">' + (i + 1) + '</span><img src="' + IMG + m.poster_path + '" alt="" loading="lazy">' +
+      '<div><div class="t">' + esc(m.title) + '</div><div class="m">' + (m.vote_average || 0).toFixed(1) + " / " + (m.release_date || "").slice(0, 4) + "</div></div></div>"
+    ).join("");
+  } catch {}
+}
+
+load();
+movies();
+setInterval(load, 60000);
 </script>
 </body>
 </html>
-
-

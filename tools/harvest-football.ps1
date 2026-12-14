@@ -103,6 +103,8 @@ foreach ($url in $Listing) {
                 competitionName = $(if ($CompNames.ContainsKey($comp)) { $CompNames[$comp] } else { ConvertTo-Pretty $comp })
                 slug            = $slug
                 title           = ConvertTo-Pretty $slug
+                homeBadge       = $null
+                awayBadge       = $null
                 home            = $null
                 away            = $null
                 page            = "https://mybuffstreams.plus/$comp/$slug/$id"
@@ -147,6 +149,12 @@ foreach ($e in $all) {
             $e.home  = ConvertTo-Clean $teams[0].Groups[1].Value
             $e.away  = ConvertTo-Clean $teams[1].Groups[1].Value
             $e.title = "$($e.home) vs $($e.away)"
+        }
+
+        $badges = [regex]::Matches($html, 'class="event-team">[\s\S]{0,300}?<img[^>]*src="([^"]+)"')
+        if ($badges.Count -eq 2) {
+            $e.homeBadge = $badges[0].Groups[1].Value
+            $e.awayBadge = $badges[1].Groups[1].Value
         }
 
         $sm = [regex]::Match($html, 'class="event-status">([^<]{1,20})<')
@@ -212,6 +220,7 @@ else {
 }
 
 if ($live.Count -eq 0) { Write-Host "no streams yet (pre-kickoff?)" -ForegroundColor Yellow; exit 0 } else { exit 0 }
+
 
 
 
