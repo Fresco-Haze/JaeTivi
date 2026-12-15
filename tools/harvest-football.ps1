@@ -50,8 +50,12 @@ function Get-Page {
 
 function ConvertTo-Pretty {
     param([string] $Slug)
+    $acr = @('fc','cf','sc','ac','ud','sv','ss','as','us','afc','psv','vfl','vfb','tsg','fsv','cd','ca','sd','rc','cs','bk','if','ff','acf','ssc')
+    $low = @('del','de','la','le','los','las','el','di','da','van','von','and','of','the','y','e')
     ($Slug -split '-' | ForEach-Object {
-        if ($_.Length -le 3) { $_.ToUpper() }
+        if ($acr -contains $_) { $_.ToUpper() }
+        elseif ($low -contains $_) { $_ }
+        elseif ($_.Length -eq 1) { $_.ToUpper() }
         else { $_.Substring(0,1).ToUpper() + $_.Substring(1) }
     }) -join ' '
 }
@@ -220,6 +224,7 @@ else {
 }
 
 if ($live.Count -eq 0) { Write-Host "no streams yet (pre-kickoff?)" -ForegroundColor Yellow; exit 0 } else { exit 0 }
+
 
 
 

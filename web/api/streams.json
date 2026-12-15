@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-15T21:12:57.7942984Z",
+    "generated":  "2026-12-15T21:20:20.4922508Z",
     "source":  "mybuffstreams.plus",
     "count":  3,
     "events":  [
@@ -7,7 +7,7 @@
                        "id":  "1703340",
                        "sport":  "football",
                        "competition":  "copa-del-rey",
-                       "competitionName":  "Copa DEL REY",
+                       "competitionName":  "Copa del Rey",
                        "slug":  "fc-barcelona-real-zaragoza",
                        "title":  "Real Zaragoza vs FC Barcelona",
                        "homeBadge":  "https://scdnmain.net/assets/team/football_2815.png",
@@ -29,7 +29,7 @@
                        "id":  "1703338",
                        "sport":  "football",
                        "competition":  "copa-del-rey",
-                       "competitionName":  "Copa DEL REY",
+                       "competitionName":  "Copa del Rey",
                        "slug":  "antequera-villarreal",
                        "title":  "Antequera vs Villarreal",
                        "homeBadge":  "https://scdnmain.net/assets/team/football_24323.png",
@@ -51,7 +51,7 @@
                        "id":  "1703341",
                        "sport":  "football",
                        "competition":  "efl-cup",
-                       "competitionName":  "EFL CUP",
+                       "competitionName":  "Efl Cup",
                        "slug":  "bradford-city-manchester-city",
                        "title":  "Manchester City vs Bradford City",
                        "homeBadge":  "https://scdnmain.net/assets/team/football_17.png",
