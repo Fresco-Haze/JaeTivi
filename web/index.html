@@ -21,14 +21,13 @@
   form.srch input{background:#0e131a;border:1px solid var(--line);border-right:0;border-radius:8px 0 0 8px;color:var(--fg);padding:8px 11px;font:inherit;font-size:13px;flex:1;min-width:0}
   form.srch button{background:var(--acc);border:0;color:#fff;padding:8px 14px;border-radius:0 8px 8px 0;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
   .btn{background:#1b222d;border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
-  .hero{position:relative;margin:20px 0 8px;border-radius:14px;overflow:hidden;background:linear-gradient(120deg,#5d0a16 0 45%,#0d1c38 55% 100%);padding:24px}
-  .hmatch{display:flex;align-items:center;gap:16px;margin-bottom:12px}
-  .hmatch img{height:64px;width:64px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.55))}
-  .hmatch .hvs{font-size:15px;font-weight:900;letter-spacing:.1em;opacity:.75}
+  .hero{position:relative;margin:20px 0 8px;border-radius:14px;overflow:hidden;min-height:340px;background:#0e131a center 22%/cover no-repeat;display:flex;align-items:flex-end;padding:26px}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,12,.95) 0 42%,rgba(6,8,12,.3) 72%,rgba(6,8,12,.85) 100%)}
 
-  .hero .hx{position:relative;z-index:2;max-width:640px}
+  .hero .hx{position:relative;z-index:2;max-width:560px}
+  .hero .ov{margin:0 0 14px;color:#c8d0dc;font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .hero .kick{display:inline-block;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:4px 11px;font-size:12px;font-weight:600;margin-bottom:8px}
-  .hero h1{margin:0 0 6px;font-size:26px;letter-spacing:-.02em}
+  .hero h1{margin:0 0 6px;font-size:32px;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(0,0,0,.6)}
   .hero p{margin:0 0 12px;color:#c8d0dc;font-size:13px}
   .hero .go{display:inline-block;background:var(--acc);color:#fff;padding:10px 18px;border-radius:8px;font-weight:700;font-size:14px}
   .cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start;margin-top:22px}
@@ -107,6 +106,7 @@
 <script>
 const TMDB = "841edd3151327fe34a6a04a5d994d294";
 const IMG = "https://image.tmdb.org/t/p/w342";
+const IMGB = "https://image.tmdb.org/t/p/w1280";
 const fxs = document.getElementById("fxs"), hero = document.getElementById("hero");
 let pool = [], tab = "now";
 
@@ -140,20 +140,6 @@ function render() {
   const fin = tab === "fin";
   const list = pool.filter(e => fin ? old(e) || (!left(e.startsAt) && e.score) : !old(e) && (left(e.startsAt) || (e.streams || []).length));
   fxs.innerHTML = list.length ? list.map(e => card(e, fin)).join("") : '<div class="empty">' + (fin ? "No finished matches." : "No live football right now.") + "</div>";
-  if (!fin && list[0]) {
-    const f = list[0], t = left(f.startsAt);
-    hero.hidden = false;
-    hero.innerHTML =
-      '<div class="hx"><div class="hmatch">' +
-      (f.homeBadge ? '<img src="' + esc(f.homeBadge) + '" alt="">' : "") +
-      '<span class="hvs">VS</span>' +
-      (f.awayBadge ? '<img src="' + esc(f.awayBadge) + '" alt="">' : "") +
-      "</div>" +
-      '<span class="kick">' + (t ? "Kickoff in " + t : "Live now") + "</span>" +
-      "<h1>" + esc(clean(f.home)) + " vs " + esc(clean(f.away)) + "</h1>" +
-      "<p>" + esc(clean(f.competitionName)) + "</p>" +
-      '<a class="go" href="/match?id=' + encodeURIComponent(f.id) + '">Watch</a></div>';
-  }
 }
 
 setInterval(() => {
@@ -184,10 +170,20 @@ async function load() {
   render();
 }
 
+function spotlight(m) {
+  hero.hidden = false;
+  hero.style.backgroundImage = "url(" + IMGB + m.backdrop_path + ")";
+  hero.innerHTML = '<div class="hx"><span class="kick">Trending now</span><h1>' + esc(m.title) + "</h1>" +
+    '<p class="ov">' + esc(m.overview || "") + "</p>" +
+    '<a class="go" href="/movie?id=' + m.id + '">Watch</a></div>';
+}
+
 async function movies() {
   try {
     const d = await fetch("https://api.themoviedb.org/3/trending/movie/week?api_key=" + TMDB).then(r => r.json());
     const list = (d.results || []).filter(m => m.poster_path).slice(0, 12);
+    const pick = list.find(m => m.backdrop_path && m.overview);
+    if (pick) spotlight(pick);
     document.getElementById("strip").innerHTML = list.map(m =>
       '<a href="/movie?id=' + m.id + '"><img src="' + IMG + m.poster_path + '" alt="" loading="lazy"><b>' + esc(m.title) + "</b></a>"
     ).join("");
@@ -204,6 +200,7 @@ setInterval(load, 60000);
 </script>
 </body>
 </html>
+
 
 
 
