@@ -46,6 +46,7 @@
   .fx .cd{position:absolute;top:8px;left:8px;background:rgba(6,9,14,.78);border-radius:6px;padding:3px 8px;font-size:11px;font-weight:700;color:#ffb3ac}
   .fx .cd.fin{color:#9fb3d1}
   .fx .cd.live{background:var(--acc);color:#fff}
+  .fx .cd.live{background:var(--acc);color:#fff}
   .fx img.c{position:absolute;top:50%;transform:translateY(-50%);height:46px;width:46px;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
   .fx img.c.h{left:16px}.fx img.c.a{right:16px}
   .fx .vs{position:absolute;inset:0;display:grid;place-content:center;font-size:19px;font-weight:900;letter-spacing:.06em;text-shadow:0 2px 8px rgba(0,0,0,.6)}
@@ -133,9 +134,11 @@ function card(e, finished) {
     '<span class="vs">VS</span><span class="nm">' + esc(clean(e.home)) + " vs " + esc(clean(e.away)) + "</span></a>";
 }
 
+const old = e => e.startsAt && Date.now() - new Date(e.startsAt) > 3 * 36e5;
+
 function render() {
   const fin = tab === "fin";
-  const list = pool.filter(e => fin ? (!left(e.startsAt) || !(e.streams || []).length && e.status) : (left(e.startsAt) || (e.streams || []).length));
+  const list = pool.filter(e => fin ? old(e) || (!left(e.startsAt) && e.score) : !old(e) && (left(e.startsAt) || (e.streams || []).length));
   fxs.innerHTML = list.length ? list.map(e => card(e, fin)).join("") : '<div class="empty">' + (fin ? "No finished matches." : "No live football right now.") + "</div>";
   if (!fin && list[0]) {
     const f = list[0], t = left(f.startsAt);
@@ -201,4 +204,5 @@ setInterval(load, 60000);
 </script>
 </body>
 </html>
+
 
