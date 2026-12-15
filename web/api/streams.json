@@ -1,72 +1,72 @@
 ﻿{
-    "generated":  "2026-12-14T18:49:44.5255179Z",
+    "generated":  "2026-12-15T21:12:57.7942984Z",
     "source":  "mybuffstreams.plus",
-    "count":  2,
+    "count":  3,
     "events":  [
                    {
-                       "id":  "1490693",
+                       "id":  "1703340",
                        "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "monza-juventus",
-                       "title":  "Juventus vs Monza",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_2687.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2729.png",
-                       "home":  "Juventus",
-                       "away":  "Monza",
-                       "page":  "https://mybuffstreams.plus/serie-a/monza-juventus/1490693",
-                       "status":  null,
+                       "competition":  "copa-del-rey",
+                       "competitionName":  "Copa DEL REY",
+                       "slug":  "fc-barcelona-real-zaragoza",
+                       "title":  "Real Zaragoza vs FC Barcelona",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_2815.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2817.png",
+                       "home":  "Real Zaragoza",
+                       "away":  "FC Barcelona",
+                       "page":  "https://mybuffstreams.plus/copa-del-rey/fc-barcelona-real-zaragoza/1703340",
+                       "status":  "2nd half",
                        "score":  null,
-                       "startsAt":  "2026-12-14T22:45:00.0000000+03:00",
+                       "startsAt":  "2026-12-15T23:00:00.0000000+03:00",
                        "streams":  [
-                                       "62625"
+                                       "62675"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62625/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62675/load-playlist-multi"
                                     ]
                    },
                    {
-                       "id":  "1490689",
+                       "id":  "1703338",
                        "sport":  "football",
-                       "competition":  "serie-a",
-                       "competitionName":  "Serie A",
-                       "slug":  "genoa-atalanta",
-                       "title":  "Atalanta vs Genoa",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_2686.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2713.png",
-                       "home":  "Atalanta",
-                       "away":  "Genoa",
-                       "page":  "https://mybuffstreams.plus/serie-a/genoa-atalanta/1490689",
-                       "status":  "58\u0027",
-                       "score":  "2-0",
-                       "startsAt":  "2026-12-14T20:30:00.0000000+03:00",
+                       "competition":  "copa-del-rey",
+                       "competitionName":  "Copa DEL REY",
+                       "slug":  "antequera-villarreal",
+                       "title":  "Antequera vs Villarreal",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_24323.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2819.png",
+                       "home":  "Antequera",
+                       "away":  "Villarreal",
+                       "page":  "https://mybuffstreams.plus/copa-del-rey/antequera-villarreal/1703338",
+                       "status":  "2nd half",
+                       "score":  null,
+                       "startsAt":  "2026-12-15T23:00:00.0000000+03:00",
                        "streams":  [
-                                       "62623"
+                                       "62676"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62676/load-playlist-multi"
                                     ]
                    },
                    {
-                       "id":  "1492958",
+                       "id":  "1703341",
                        "sport":  "football",
-                       "competition":  "laliga",
-                       "competitionName":  "Laliga",
-                       "slug":  "celta-vigo-espanyol",
-                       "title":  "Espanyol vs Celta Vigo",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_2814.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2821.png",
-                       "home":  "Espanyol",
-                       "away":  "Celta Vigo",
-                       "page":  "https://mybuffstreams.plus/laliga/celta-vigo-espanyol/1492958",
-                       "status":  null,
+                       "competition":  "efl-cup",
+                       "competitionName":  "EFL CUP",
+                       "slug":  "bradford-city-manchester-city",
+                       "title":  "Manchester City vs Bradford City",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_17.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_22.png",
+                       "home":  "Manchester City",
+                       "away":  "Bradford City",
+                       "page":  "https://mybuffstreams.plus/efl-cup/bradford-city-manchester-city/1703341",
+                       "status":  "2nd half",
                        "score":  null,
-                       "startsAt":  "2026-12-14T23:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-15T23:00:00.0000000+03:00",
                        "streams":  [
-
+                                       "62673"
                                    ],
                        "playlist":  [
-
+                                        "https://chatgpt.hereisman.net/playlist/62673/load-playlist-multi"
                                     ]
                    }
                ]
