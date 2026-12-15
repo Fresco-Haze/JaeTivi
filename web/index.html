@@ -21,9 +21,11 @@
   form.srch input{background:#0e131a;border:1px solid var(--line);border-right:0;border-radius:8px 0 0 8px;color:var(--fg);padding:8px 11px;font:inherit;font-size:13px;flex:1;min-width:0}
   form.srch button{background:var(--acc);border:0;color:#fff;padding:8px 14px;border-radius:0 8px 8px 0;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
   .btn{background:#1b222d;border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
-  .hero{position:relative;margin:18px 0 8px;border-radius:14px;overflow:hidden;min-height:250px;background:linear-gradient(120deg,#5d0a16 0 45%,#0d1c38 55% 100%);display:flex;align-items:flex-end;padding:22px}
-  .hero img.c{position:absolute;height:120px;opacity:.9;top:22px}
-  .hero img.c.h{left:24px}.hero img.c.a{right:24px}
+  .hero{position:relative;margin:20px 0 8px;border-radius:14px;overflow:hidden;background:linear-gradient(120deg,#5d0a16 0 45%,#0d1c38 55% 100%);padding:24px}
+  .hmatch{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+  .hmatch img{height:64px;width:64px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.55))}
+  .hmatch .hvs{font-size:15px;font-weight:900;letter-spacing:.1em;opacity:.75}
+
   .hero .hx{position:relative;z-index:2;max-width:640px}
   .hero .kick{display:inline-block;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:4px 11px;font-size:12px;font-weight:600;margin-bottom:8px}
   .hero h1{margin:0 0 6px;font-size:26px;letter-spacing:-.02em}
@@ -43,6 +45,7 @@
   .fx:hover{outline:2px solid rgba(255,255,255,.22);outline-offset:-2px}
   .fx .cd{position:absolute;top:8px;left:8px;background:rgba(6,9,14,.78);border-radius:6px;padding:3px 8px;font-size:11px;font-weight:700;color:#ffb3ac}
   .fx .cd.fin{color:#9fb3d1}
+  .fx .cd.live{background:var(--acc);color:#fff}
   .fx img.c{position:absolute;top:50%;transform:translateY(-50%);height:46px;width:46px;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
   .fx img.c.h{left:16px}.fx img.c.a{right:16px}
   .fx .vs{position:absolute;inset:0;display:grid;place-content:center;font-size:19px;font-weight:900;letter-spacing:.06em;text-shadow:0 2px 8px rgba(0,0,0,.6)}
@@ -83,7 +86,6 @@
         <h2>Live Football</h2>
         <span class="pill" id="pill">Live &amp; Upcoming</span>
         <div class="tabs">
-          <button data-t="now" class="on">Live &amp; Upcoming</button>
           <button data-t="fin">Finished</button>
         </div>
         <a class="all" href="/live">View All Matches &rarr;</a>
@@ -119,7 +121,11 @@ function left(iso) {
 
 function card(e, finished) {
   const t = left(e.startsAt);
-  const badge = finished ? '<span class="cd fin">Finished</span>' : (t ? '<span class="cd" data-ko="' + esc(e.startsAt) + '">Upcoming: ' + t + "</span>" : '<span class="cd">Starting</span>');
+  const live = !finished && (e.streams || []).length;
+  const badge = finished ? '<span class="cd fin">Finished</span>'
+    : live ? '<span class="cd live">Live</span>'
+    : t ? '<span class="cd" data-ko="' + esc(e.startsAt) + '">Upcoming: ' + t + "</span>"
+    : '<span class="cd">Starting</span>';
   const hb = e.homeBadge ? '<img class="c h" src="' + esc(e.homeBadge) + '" alt="" loading="lazy">' : "";
   const ab = e.awayBadge ? '<img class="c a" src="' + esc(e.awayBadge) + '" alt="" loading="lazy">' : "";
   const sc = finished && e.score ? '<span class="sc">' + esc(e.score) + "</span>" : "";
@@ -135,9 +141,12 @@ function render() {
     const f = list[0], t = left(f.startsAt);
     hero.hidden = false;
     hero.innerHTML =
-      (f.homeBadge ? '<img class="c h" src="' + esc(f.homeBadge) + '" alt="">' : "") +
-      (f.awayBadge ? '<img class="c a" src="' + esc(f.awayBadge) + '" alt="">' : "") +
-      '<div class="hx"><span class="kick">' + (t ? "Kickoff in " + t : "Starting now") + "</span>" +
+      '<div class="hx"><div class="hmatch">' +
+      (f.homeBadge ? '<img src="' + esc(f.homeBadge) + '" alt="">' : "") +
+      '<span class="hvs">VS</span>' +
+      (f.awayBadge ? '<img src="' + esc(f.awayBadge) + '" alt="">' : "") +
+      "</div>" +
+      '<span class="kick">' + (t ? "Kickoff in " + t : "Live now") + "</span>" +
       "<h1>" + esc(clean(f.home)) + " vs " + esc(clean(f.away)) + "</h1>" +
       "<p>" + esc(clean(f.competitionName)) + "</p>" +
       '<a class="go" href="/match?id=' + encodeURIComponent(f.id) + '">Watch</a></div>';
@@ -147,7 +156,7 @@ function render() {
 setInterval(() => {
   document.querySelectorAll("[data-ko]").forEach(n => {
     const t = left(n.dataset.ko);
-    n.textContent = t ? "Upcoming: " + t : "Starting";
+    n.textContent = t ? "Upcoming: " + t : "Live";
   });
 }, 1000);
 
@@ -192,3 +201,4 @@ setInterval(load, 60000);
 </script>
 </body>
 </html>
+
