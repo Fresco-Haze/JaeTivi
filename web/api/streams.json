@@ -1,50 +1,72 @@
 ﻿{
-    "generated":  "2026-12-16T05:39:08.0263173Z",
+    "generated":  "2026-12-16T18:46:38.9851072Z",
     "source":  "mybuffstreams.plus",
-    "count":  1,
+    "count":  3,
     "events":  [
                    {
-                       "id":  "1704057",
-                       "sport":  "football",
-                       "competition":  "saudi-pro-league",
-                       "competitionName":  "Saudi Pro League",
-                       "slug":  "al-fayha-al-nassr",
-                       "title":  "Al-Fayha vs Al-Nassr",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_168094.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_23400.png",
-                       "home":  "Al-Fayha",
-                       "away":  "Al-Nassr",
-                       "page":  "https://mybuffstreams.plus/saudi-pro-league/al-fayha-al-nassr/1704057",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-16T20:30:00.0000000+03:00",
-                       "streams":  [
-                                       "62727"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62727/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1704035",
+                       "id":  "1704033",
                        "sport":  "football",
                        "competition":  "copa-del-rey",
                        "competitionName":  "Copa del Rey",
-                       "slug":  "arosa-sc-atletico-madrid",
-                       "title":  "Arosa SC vs Atlético Madrid",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_263549.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2836.png",
-                       "home":  "Arosa SC",
-                       "away":  "Atlético Madrid",
-                       "page":  "https://mybuffstreams.plus/copa-del-rey/arosa-sc-atletico-madrid/1704035",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
+                       "slug":  "girona-fc-deportivo-alaves",
+                       "title":  "Girona FC vs Deportivo Alavés",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_24264.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2885.webp",
+                       "home":  "Girona FC",
+                       "away":  "Deportivo Alavés",
+                       "page":  "https://mybuffstreams.plus/copa-del-rey/girona-fc-deportivo-alaves/1704033",
+                       "status":  "41\u0027",
+                       "score":  "0-1",
+                       "startsAt":  "2026-12-16T21:00:00.0000000+03:00",
                        "streams":  [
-
+                                       "62734"
                                    ],
                        "playlist":  [
-
+                                        "https://chatgpt.hereisman.net/playlist/62734/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1704034",
+                       "sport":  "football",
+                       "competition":  "copa-del-rey",
+                       "competitionName":  "Copa del Rey",
+                       "slug":  "reus-fc-reddis-real-sociedad",
+                       "title":  "Reus FC Reddis vs Real Sociedad",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_486292.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2824.webp",
+                       "home":  "Reus FC Reddis",
+                       "away":  "Real Sociedad",
+                       "page":  "https://mybuffstreams.plus/copa-del-rey/reus-fc-reddis-real-sociedad/1704034",
+                       "status":  "1st half",
+                       "score":  null,
+                       "startsAt":  "2026-12-16T21:00:00.0000000+03:00",
+                       "streams":  [
+                                       "62733"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62733/load-playlist-multi"
+                                    ]
+                   },
+                   {
+                       "id":  "1704040",
+                       "sport":  "football",
+                       "competition":  "efl-cup",
+                       "competitionName":  "Efl Cup",
+                       "slug":  "sunderland-crystal-palace",
+                       "title":  "Crystal Palace vs Sunderland",
+                       "homeBadge":  "https://res.cloudinary.com/xfl-sandbox/image/upload/v1579108036/xfl-qa/assets/team-logo/renegades.png",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_41.webp",
+                       "home":  "Crystal Palace",
+                       "away":  "Sunderland",
+                       "page":  "https://mybuffstreams.plus/efl-cup/sunderland-crystal-palace/1704040",
+                       "status":  null,
+                       "score":  null,
+                       "startsAt":  "2026-12-16T22:30:00.0000000+03:00",
+                       "streams":  [
+                                       "62735"
+                                   ],
+                       "playlist":  [
+                                        "https://chatgpt.hereisman.net/playlist/62735/load-playlist-multi"
                                     ]
                    },
                    {
@@ -54,8 +76,8 @@
                        "competitionName":  "Copa del Rey",
                        "slug":  "ue-sant-andreu-valencia",
                        "title":  "UE Sant Andreu vs Valencia",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_24363.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2828.png",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_24363.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2828.webp",
                        "home":  "UE Sant Andreu",
                        "away":  "Valencia",
                        "page":  "https://mybuffstreams.plus/copa-del-rey/ue-sant-andreu-valencia/1704038",
@@ -76,8 +98,8 @@
                        "competitionName":  "Coppa Italia",
                        "slug":  "ssc-napoli-fiorentina",
                        "title":  "SSC Napoli vs Fiorentina",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_2714.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2693.png",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_2714.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2693.webp",
                        "home":  "SSC Napoli",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/coppa-italia/ssc-napoli-fiorentina/1704042",
@@ -98,8 +120,8 @@
                        "competitionName":  "Efl Cup",
                        "slug":  "bournemouth-liverpool-fc",
                        "title":  "Liverpool FC vs Bournemouth",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_44.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_60.png",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_44.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_60.webp",
                        "home":  "Liverpool FC",
                        "away":  "Bournemouth",
                        "page":  "https://mybuffstreams.plus/efl-cup/bournemouth-liverpool-fc/1704041",
@@ -114,64 +136,20 @@
                                     ]
                    },
                    {
-                       "id":  "1704040",
-                       "sport":  "football",
-                       "competition":  "efl-cup",
-                       "competitionName":  "Efl Cup",
-                       "slug":  "sunderland-crystal-palace",
-                       "title":  "Crystal Palace vs Sunderland",
-                       "homeBadge":  "https://res.cloudinary.com/xfl-sandbox/image/upload/v1579108036/xfl-qa/assets/team-logo/renegades.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_41.png",
-                       "home":  "Crystal Palace",
-                       "away":  "Sunderland",
-                       "page":  "https://mybuffstreams.plus/efl-cup/sunderland-crystal-palace/1704040",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-16T22:30:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1704034",
+                       "id":  "1704035",
                        "sport":  "football",
                        "competition":  "copa-del-rey",
                        "competitionName":  "Copa del Rey",
-                       "slug":  "reus-fc-reddis-real-sociedad",
-                       "title":  "Reus FC Reddis vs Real Sociedad",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_486292.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2824.png",
-                       "home":  "Reus FC Reddis",
-                       "away":  "Real Sociedad",
-                       "page":  "https://mybuffstreams.plus/copa-del-rey/reus-fc-reddis-real-sociedad/1704034",
+                       "slug":  "arosa-sc-atletico-madrid",
+                       "title":  "Arosa SC vs Atlético Madrid",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_263549.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2836.webp",
+                       "home":  "Arosa SC",
+                       "away":  "Atlético Madrid",
+                       "page":  "https://mybuffstreams.plus/copa-del-rey/arosa-sc-atletico-madrid/1704035",
                        "status":  null,
                        "score":  null,
-                       "startsAt":  "2026-12-16T21:00:00.0000000+03:00",
-                       "streams":  [
-
-                                   ],
-                       "playlist":  [
-
-                                    ]
-                   },
-                   {
-                       "id":  "1704033",
-                       "sport":  "football",
-                       "competition":  "copa-del-rey",
-                       "competitionName":  "Copa del Rey",
-                       "slug":  "girona-fc-deportivo-alaves",
-                       "title":  "Girona FC vs Deportivo Alavés",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_24264.png",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2885.png",
-                       "home":  "Girona FC",
-                       "away":  "Deportivo Alavés",
-                       "page":  "https://mybuffstreams.plus/copa-del-rey/girona-fc-deportivo-alaves/1704033",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-16T21:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
 
                                    ],
