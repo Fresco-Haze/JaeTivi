@@ -1,4 +1,4 @@
-﻿const ALLOW = new Set([
+const ALLOW = new Set([
   "devstreaming-cdn.apple.com",
   "provider-a.example",
   "provider-b.example",
@@ -7,7 +7,13 @@
   "vidsrc.me",
   "2embed.cc",
   "embed.su",
+  "gooz.aapmains.net",
+  "chatgpt.hereisman.net",
 ]);
+
+const REFERER = {
+  "chatgpt.hereisman.net": "https://gooz.aapmains.net/",
+};
 
 function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } }
 function allowed(h) { for (const a of ALLOW) if (h === a || h.endsWith("." + a)) return true; return false; }
@@ -28,7 +34,7 @@ export default {
     const h = hostOf(target);
     if (!allowed(h)) return new Response("host not allowed: " + h, { status: 403 });
 
-    const ref = "https://" + h + "/";
+    const ref = REFERER[h] || "https://" + h + "/";
     let r;
     try {
       r = await fetch(target, {
@@ -47,7 +53,9 @@ export default {
     const type = r.headers.get("content-type") || "";
     const self = new URL(req.url).origin;
 
-    if (type.includes("mpegurl") || target.includes(".m3u8")) {
+    const isList = type.includes("mpegurl") || /\.m3u8|load-playlist|playlist/i.test(target);
+
+    if (isList) {
       return new Response(rewrite(await r.text(), target, self), {
         headers: {
           "Content-Type": "application/vnd.apple.mpegurl",
@@ -66,3 +74,4 @@ export default {
     });
   },
 };
+

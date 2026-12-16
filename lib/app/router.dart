@@ -12,6 +12,7 @@ import '../features/settings/debrid_services_screen.dart';
 import '../features/shows/shows_screen.dart';
 import '../features/shows/shows_home_screen.dart';
 import '../features/shows/show_detail_screen.dart';
+import '../features/shows/webview_screen.dart';
 import '../features/splash/splash_screen.dart';
 import '../platform/tv/tv_shell.dart';
 import '../data/models/show.dart';
@@ -70,6 +71,15 @@ GoRouter createRouter() {
       },
     ),
     GoRoute(
+      path: '/web',
+      builder: (context, state) {
+        final q = state.uri.queryParameters;
+        return WebViewScreen(
+          url: q['u'] ?? 'https://my-changes.jaetivi-site.pages.dev',
+          title: q['t'] ?? 'Preview',
+        );
+      },
+    ),    GoRoute(
       path: '/shows',
       builder: (context, state) => const ShowsHomeScreen(),
     ),
@@ -93,7 +103,7 @@ GoRouter createRouter() {
 
   if (PlatformInfo.isTV) {
     return GoRouter(
-      initialLocation: '/splash',
+      initialLocation: '/web',
       routes: [
         ShellRoute(
           builder: (context, state, child) => TvShell(child: child),
@@ -106,7 +116,7 @@ GoRouter createRouter() {
 
   // Non-TV: flat routes (original behavior)
   return GoRouter(
-    initialLocation: '/splash',
+    initialLocation: '/web',
     routes: [
       ...sidebarRoutes,
       ...standaloneRoutes,
@@ -116,3 +126,6 @@ GoRouter createRouter() {
 
 /// Global router instance — initialized lazily.
 late final GoRouter router = createRouter();
+
+
+
