@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-16T20:19:48.2846533Z",
+    "generated":  "2026-12-16T20:49:48.4664640Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -15,16 +15,16 @@
                        "home":  "Liverpool FC",
                        "away":  "Bournemouth",
                        "page":  "https://mybuffstreams.plus/efl-cup/bournemouth-liverpool-fc/1704041",
-                       "status":  "16\u0027",
-                       "score":  "0-0",
+                       "status":  "45\u0027+1\u0027",
+                       "score":  "2-0",
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
-                                       "62738",
-                                       "62736"
+                                       "62736",
+                                       "62738"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62738/load-playlist-multi",
-                                        "https://chatgpt.hereisman.net/playlist/62736/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62736/load-playlist-multi",
+                                        "https://chatgpt.hereisman.net/playlist/62738/load-playlist-multi"
                                     ]
                    },
                    {
@@ -61,8 +61,8 @@
                        "home":  "SSC Napoli",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/coppa-italia/ssc-napoli-fiorentina/1704042",
-                       "status":  "15\u0027",
-                       "score":  "0-0",
+                       "status":  "45\u0027+1\u0027",
+                       "score":  "0-1",
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
                                        "62737"
@@ -83,7 +83,7 @@
                        "home":  "Crystal Palace",
                        "away":  "Sunderland",
                        "page":  "https://mybuffstreams.plus/efl-cup/sunderland-crystal-palace/1704040",
-                       "status":  "45\u0027",
+                       "status":  "56\u0027",
                        "score":  "1-0",
                        "startsAt":  "2026-12-16T22:30:00.0000000+03:00",
                        "streams":  [
