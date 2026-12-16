@@ -1,7 +1,7 @@
 ﻿{
-    "generated":  "2026-12-16T20:00:02.6935261Z",
+    "generated":  "2026-12-16T20:09:52.3914104Z",
     "source":  "mybuffstreams.plus",
-    "count":  6,
+    "count":  5,
     "events":  [
                    {
                        "id":  "1704041",
@@ -15,8 +15,8 @@
                        "home":  "Liverpool FC",
                        "away":  "Bournemouth",
                        "page":  "https://mybuffstreams.plus/efl-cup/bournemouth-liverpool-fc/1704041",
-                       "status":  null,
-                       "score":  null,
+                       "status":  "5\u0027",
+                       "score":  "0-0",
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
                                        "62736",
@@ -39,7 +39,7 @@
                        "home":  "UE Sant Andreu",
                        "away":  "Valencia",
                        "page":  "https://mybuffstreams.plus/copa-del-rey/ue-sant-andreu-valencia/1704038",
-                       "status":  null,
+                       "status":  "1st half",
                        "score":  null,
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
@@ -61,36 +61,14 @@
                        "home":  "SSC Napoli",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/coppa-italia/ssc-napoli-fiorentina/1704042",
-                       "status":  null,
-                       "score":  null,
+                       "status":  "5\u0027",
+                       "score":  "0-0",
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
                                        "62737"
                                    ],
                        "playlist":  [
                                         "https://chatgpt.hereisman.net/playlist/62737/load-playlist-multi"
-                                    ]
-                   },
-                   {
-                       "id":  "1704035",
-                       "sport":  "football",
-                       "competition":  "copa-del-rey",
-                       "competitionName":  "Copa del Rey",
-                       "slug":  "arosa-sc-atletico-madrid",
-                       "title":  "Arosa SC vs Atlético Madrid",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_263549.webp",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2836.webp",
-                       "home":  "Arosa SC",
-                       "away":  "Atlético Madrid",
-                       "page":  "https://mybuffstreams.plus/copa-del-rey/arosa-sc-atletico-madrid/1704035",
-                       "status":  null,
-                       "score":  null,
-                       "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
-                       "streams":  [
-                                       "62739"
-                                   ],
-                       "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62739/load-playlist-multi"
                                     ]
                    },
                    {
@@ -105,7 +83,7 @@
                        "home":  "Crystal Palace",
                        "away":  "Sunderland",
                        "page":  "https://mybuffstreams.plus/efl-cup/sunderland-crystal-palace/1704040",
-                       "status":  "25\u0027",
+                       "status":  "38\u0027",
                        "score":  "0-0",
                        "startsAt":  "2026-12-16T22:30:00.0000000+03:00",
                        "streams":  [
@@ -116,25 +94,25 @@
                                     ]
                    },
                    {
-                       "id":  "1704034",
+                       "id":  "1704035",
                        "sport":  "football",
                        "competition":  "copa-del-rey",
                        "competitionName":  "Copa del Rey",
-                       "slug":  "reus-fc-reddis-real-sociedad",
-                       "title":  "Reus FC Reddis vs Real Sociedad",
-                       "homeBadge":  "https://scdnmain.net/assets/team/football_486292.webp",
-                       "awayBadge":  "https://scdnmain.net/assets/team/football_2824.webp",
-                       "home":  "Reus FC Reddis",
-                       "away":  "Real Sociedad",
-                       "page":  "https://mybuffstreams.plus/copa-del-rey/reus-fc-reddis-real-sociedad/1704034",
-                       "status":  "2nd half",
+                       "slug":  "arosa-sc-atletico-madrid",
+                       "title":  "Arosa SC vs Atlético Madrid",
+                       "homeBadge":  "https://scdnmain.net/assets/team/football_263549.webp",
+                       "awayBadge":  "https://scdnmain.net/assets/team/football_2836.webp",
+                       "home":  "Arosa SC",
+                       "away":  "Atlético Madrid",
+                       "page":  "https://mybuffstreams.plus/copa-del-rey/arosa-sc-atletico-madrid/1704035",
+                       "status":  "1st half",
                        "score":  null,
-                       "startsAt":  "2026-12-16T21:00:00.0000000+03:00",
+                       "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
-                                       "62733"
+                                       "62739"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62733/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62739/load-playlist-multi"
                                     ]
                    }
                ]
