@@ -1,5 +1,5 @@
 ﻿{
-    "generated":  "2026-12-16T20:59:47.0752479Z",
+    "generated":  "2026-12-16T21:19:47.1323331Z",
     "source":  "mybuffstreams.plus",
     "count":  5,
     "events":  [
@@ -15,16 +15,16 @@
                        "home":  "Liverpool FC",
                        "away":  "Bournemouth",
                        "page":  "https://mybuffstreams.plus/efl-cup/bournemouth-liverpool-fc/1704041",
-                       "status":  "HT",
-                       "score":  "2-0",
+                       "status":  "56\u0027",
+                       "score":  "3-0",
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
-                                       "62738",
-                                       "62736"
+                                       "62736",
+                                       "62738"
                                    ],
                        "playlist":  [
-                                        "https://chatgpt.hereisman.net/playlist/62738/load-playlist-multi",
-                                        "https://chatgpt.hereisman.net/playlist/62736/load-playlist-multi"
+                                        "https://chatgpt.hereisman.net/playlist/62736/load-playlist-multi",
+                                        "https://chatgpt.hereisman.net/playlist/62738/load-playlist-multi"
                                     ]
                    },
                    {
@@ -39,7 +39,7 @@
                        "home":  "UE Sant Andreu",
                        "away":  "Valencia",
                        "page":  "https://mybuffstreams.plus/copa-del-rey/ue-sant-andreu-valencia/1704038",
-                       "status":  "Halftime",
+                       "status":  "2nd half",
                        "score":  null,
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
@@ -61,7 +61,7 @@
                        "home":  "SSC Napoli",
                        "away":  "Fiorentina",
                        "page":  "https://mybuffstreams.plus/coppa-italia/ssc-napoli-fiorentina/1704042",
-                       "status":  "HT",
+                       "status":  "54\u0027",
                        "score":  "0-1",
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
@@ -83,7 +83,7 @@
                        "home":  "Crystal Palace",
                        "away":  "Sunderland",
                        "page":  "https://mybuffstreams.plus/efl-cup/sunderland-crystal-palace/1704040",
-                       "status":  "65\u0027",
+                       "status":  "84\u0027",
                        "score":  "1-0",
                        "startsAt":  "2026-12-16T22:30:00.0000000+03:00",
                        "streams":  [
@@ -105,7 +105,7 @@
                        "home":  "Arosa SC",
                        "away":  "Atlético Madrid",
                        "page":  "https://mybuffstreams.plus/copa-del-rey/arosa-sc-atletico-madrid/1704035",
-                       "status":  "Halftime",
+                       "status":  "2nd half",
                        "score":  null,
                        "startsAt":  "2026-12-16T23:00:00.0000000+03:00",
                        "streams":  [
