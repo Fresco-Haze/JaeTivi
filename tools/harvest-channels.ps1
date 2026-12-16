@@ -29,9 +29,15 @@ foreach ($c in $srcs) {
     }
 }
 
-$ranked = @($chans | Sort-Object { if ($_.name -match 'news|sport|espn|bein|eurosport|sky|24') { 0 } else { 1 } })
+$good = @($chans | Where-Object { $_.name -notmatch 'Not 24/7' })
+foreach ($x in $good) {
+    $x.name = ($x.name -replace '\s*\(\d+p\)', '' -replace '\s*\[[^\]]*\]', '').Trim()
+}
+$good = @($good | Sort-Object name -Unique)
+$ranked = @($good | Sort-Object { if ($_.name -match 'BBC|CNN|Al Jazeera|Sky|DW |France 24|Bloomberg|CNBC|Euronews|ESPN|beIN|Sport|News') { 0 } else { 1 } })
 $pick = @($ranked | Select-Object -First $Max)
 $payload = [pscustomobject]@{ generated = (Get-Date).ToUniversalTime().ToString('o'); count = $pick.Count; channels = $pick }
 New-Item -ItemType Directory -Force (Split-Path -Parent $Out) | Out-Null
 $payload | ConvertTo-Json -Depth 5 | Set-Content -Path $Out -Encoding UTF8
 Write-Host ("wrote {0} channels" -f $pick.Count)
+
