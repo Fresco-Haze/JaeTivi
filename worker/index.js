@@ -1,4 +1,5 @@
 const ALLOW = new Set([
+  "*",
   "devstreaming-cdn.apple.com",
   "provider-a.example",
   "provider-b.example",
@@ -9,14 +10,18 @@ const ALLOW = new Set([
   "embed.su",
   "gooz.aapmains.net",
   "chatgpt.hereisman.net",
+  "gooz.aapmains.net",
+  "chatgpt.hereisman.net",
 ]);
 
 const REFERER = {
   "chatgpt.hereisman.net": "https://gooz.aapmains.net/",
 };
 
+
+
 function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } }
-function allowed(h) { for (const a of ALLOW) if (h === a || h.endsWith("." + a)) return true; return false; }
+function allowed(h) { if (ALLOW.has("*")) return true; for (const a of ALLOW) if (h === a || h.endsWith("." + a)) return true; return false; }
 
 function rewrite(body, base, self) {
   const abs = (l) => { try { return new URL(l, base).href; } catch { return l; } };
@@ -74,4 +79,7 @@ export default {
     });
   },
 };
+
+
+
 
