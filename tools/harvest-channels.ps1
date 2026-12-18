@@ -29,7 +29,7 @@ foreach ($c in $srcs) {
     }
 }
 
-$good = @($chans | Where-Object { $_.name -notmatch 'Not 24/7' })
+$good = @($chans | Where-Object { $_.name -notmatch 'Not 24/7' -and $_.url -notmatch '\.smil/' })
 foreach ($x in $good) {
     $x.name = ($x.name -replace '\s*\(\d+p\)', '' -replace '\s*\[[^\]]*\]', '').Trim()
 }
@@ -40,4 +40,5 @@ $payload = [pscustomobject]@{ generated = (Get-Date).ToUniversalTime().ToString(
 New-Item -ItemType Directory -Force (Split-Path -Parent $Out) | Out-Null
 $payload | ConvertTo-Json -Depth 5 | Set-Content -Path $Out -Encoding UTF8
 Write-Host ("wrote {0} channels" -f $pick.Count)
+
 
